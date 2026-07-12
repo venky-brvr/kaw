@@ -4,7 +4,10 @@
 
 <h2 align="center">KAW API Client Library</h3>
 
-Disclaimer: This is a public version of our API client for the game `Kingdoms At War` that was in use from 2020 - 2025.
+## Disclaimer
+
+This is a public version of our API client for the game [Kingdoms at War](https://play.google.com/store/apps/details?id=ata.squid.kaw&hl=en_CA)
+that was in use from 2020 - 2025.
 The code is still functional, but some of the version parameters - game version, client version, etc. - need to be
 updated and maintained by anyone looking to use this client.
 
