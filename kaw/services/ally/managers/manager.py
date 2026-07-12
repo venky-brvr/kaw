@@ -1,0 +1,37 @@
+import sys
+from abc import ABC, abstractmethod
+from typing import Any
+
+import structlog
+
+from kaw import User
+
+logger = structlog.get_logger()
+
+
+class Manager(ABC):
+    def __init__(
+        self,
+        user: User,
+    ):
+        self.user = user
+
+    def log(self, details: str, **kwargs: Any) -> None:
+        """Emit a log message.
+
+        Args:
+            details: The details of the event.
+            kwargs: Additional key/value pairs to include in the log message.
+        """
+        logger.info(
+            event=details,
+            email=self.user.email,
+            username=self.user.data.username,
+            **kwargs,
+        )
+
+    @abstractmethod
+    def go(self) -> None: ...
+
+    def shutdown(self):
+        sys.exit()

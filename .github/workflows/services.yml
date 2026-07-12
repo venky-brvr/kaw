@@ -1,0 +1,34 @@
+name: CI
+
+on:
+  pull_request:
+    paths:
+      - 'services/**/*'
+
+jobs:
+  run-service-setup:
+    strategy:
+      matrix:
+        target: ["./services/legends"]
+    uses: ./.github/workflows/setup.yml
+    with:
+      DIRECTORY: ${{ matrix.target }}
+      PYTHON_VERSIONS: '["3.11", "3.12"]'
+  
+  run-service-code-quality:
+    strategy:
+      matrix:
+        target: ["./services/legends"]
+    uses: ./.github/workflows/code_quality.yml
+    with:
+      DIRECTORY: ${{ matrix.target }}
+      PYTHON_VERSIONS: '["3.11", "3.12"]'
+  
+  run-service-test:
+    strategy:
+      matrix:
+        target: ["./services/legends"]
+    uses: ./.github/workflows/test.yml
+    with:
+      DIRECTORY: ${{ matrix.target }}
+      PYTHON_VERSIONS: '["3.11", "3.12"]'

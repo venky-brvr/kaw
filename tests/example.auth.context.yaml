@@ -1,0 +1,10 @@
+kaw:
+  android:
+    version: 186915
+    client_version: 326
+    channel_id: 16
+    client_id: ata.squid.kaw
+    scope: '["all"]'
+    client_secret: n0ts0s3cr3t
+  client_information:
+    version_name: "4.84"

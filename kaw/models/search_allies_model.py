@@ -1,0 +1,29 @@
+# ruff: noqa
+from pydantic import BaseModel
+from typing import List, Optional, Any
+
+
+class Bonus(BaseModel):
+    attack: int
+    defense: int
+    spy_attack: int
+    spy_defense: int
+    plunder: int
+
+
+class User(BaseModel):
+    user_id: int
+    username: str
+    avatar_type: int
+    avatar_id: int
+    superpower_expire_date: Optional[Any] = None
+    class_id: int
+    combined_stats: int
+    guild_id: Optional[Any] = None
+    cost: int
+    bonus: Bonus
+    recent_gifts: List[Any]
+
+
+class SearchAlliesModel(BaseModel):
+    users: List[User]

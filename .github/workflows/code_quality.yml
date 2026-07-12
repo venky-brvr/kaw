@@ -1,0 +1,35 @@
+name: Code Quality Template
+
+on:
+  workflow_call:
+    inputs:
+      DIRECTORY:
+        required: true
+        type: string
+        description: The root directory of the project to run the CI on.
+      PYTHON_VERSIONS:
+        required: true
+        type: string
+        description: A JSON string of a list of Python versions. Example - "['3.11', '3.12']"
+
+
+jobs:
+  code-quality:
+    strategy:
+      matrix:
+        version: ['3.11', '3.12']
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Set up Python
+        uses: actions/setup-python@v3
+        with:
+          python-version: ${{ matrix.version }}
+      - name: Setup
+        run: pip install -r requirements-dev.txt
+      - name: Run Ruff
+        run: ruff check --output-format=github ${{ inputs.DIRECTORY }}
+      - name: Run Black
+        run: black --check ${{ inputs.DIRECTORY }}
+      - name: Run Mypy
+        run: mypy --strict ${{ inputs.DIRECTORY }}

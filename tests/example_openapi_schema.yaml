@@ -1,0 +1,984 @@
+openapi: 3.1.0
+info:
+  title: Kingdoms at War API
+  version: 1.0.0
+servers:
+  - url: "https://api.kingdomsatwar.com"
+components:
+  securitySchemes:
+    bearerAuth:
+      description: B64 encoded access_token from /login/oauth/.
+      type: http
+      scheme: bearer
+      bearerFormat: access_token
+paths:
+  /game/poll/notices/:
+    post:
+      x-alias: poll_notices
+      tags:
+        - misc
+      security:
+        - bearerAuth: []
+  /game/login/oauth/:
+    post:
+      x-alias: login
+      tags:
+        - login
+      deprecated: false
+      description: Login.
+      requestBody:
+        content:
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              required:
+                - version
+                - client_version
+                - channel_id
+                - grant_type
+                - client_id
+                - client_secret
+                - scope
+                - client_information
+              properties:
+                refresh_token:
+                  type: string
+                  description: OAuth refresh token.
+                username:
+                  type: string
+                  description: Email address.
+                password:
+                  type: string
+                  description: Password.
+                version:
+                  type: integer
+                  description: Current KaW version id.
+                client_version:
+                  type: integer
+                  description: Current KaW client version.
+                channel_id:
+                  type: integer
+                  description: 12 for iOS. 16 for Android.
+                grant_type:
+                  type: string
+                  description: password or refresh_token.
+                bundle_id:
+                  type: string
+                  description: ata.squid.kaw for Android. ata.tuna.kaw for iOS. Not required for oauth with refresh token.
+                client_id:
+                  type: string
+                  description: ata.squid.kaw for Android. ata.tuna.kaw for iOS.
+                client_secret:
+                  type: string
+                  description: "n0ts0s3cr3t"
+                device_id:
+                  type: string
+                  description: Unique device ID.
+                scope:
+                  type: string
+                  description: '["all"]'
+                client_information:
+                  type: object
+                  description: Device metadata. Used for linking/identifying devices.
+                  properties:
+                    af_id: 
+                      type: string
+                      description: Apps Flyer ID.
+                      example: 9714621251145-8496282015300921067
+                    android_advertising: 
+                      type: string
+                      description: Android advertising ID. UUID4.
+                      example: d11ba672-ee6a-4768-982b-259177111854
+                    app_set_id:
+                      type: string
+                      description: device id / app set id.
+                    android_id: 
+                      type: string
+                      description: Android ID.
+                      example: 4e891804420c5d7a
+                    bundle_id: 
+                      type: string
+                      description: ata.squid.kaw for Android. ata.tuna.kaw for iOS.
+                    country: 
+                      type: string
+                      description: Country code.
+                      example: US
+                    dpi: 
+                      type: string
+                      description: Screen DPI.
+                      example: xhdpi
+                    ether_map: 
+                      type: object
+                      properties:
+                        1: 
+                          type: string
+                          description: 6 pairs of colon-separated doublets.
+                          example: EC:C8:7B:A8:6A:E4
+                    hardware_version: 
+                      type: string 
+                      example: Android|S6506
+                    language: 
+                      type: string
+                      description: Language.
+                      example: en
+                    limit_ad_tracking: 
+                      type: string
+                      description: True or False.
+                      example: False
+                    locale: 
+                      type: string
+                      example: en_ca
+                    os_build: 
+                      type: string
+                      description: Operating system build string.
+                      example: Build/RQ2A.210505.003
+                    os_name: 
+                      type: string
+                      description: Operating system name.
+                      example: Android
+                    os_version: 
+                      type: string
+                      description: Operating system version.
+                      example: "11"
+                    referrer: 
+                      type: string
+                      example: utm_source=google-play&utm_medium=organic
+                    screen_size: 
+                      type: string
+                      description: Screen size.
+                      example: screen_large
+                    user_agent: 
+                      type: string
+                      example: Mozilla\\/5.0 (Linux; Android 11; ALCATEL_ONE_TOUCH_903 Build\\/RQ2A.210505.003; wv) AppleWebKit\\/537.36 (KHTML, like Gecko) Version\\/4.0 Chrome\\/65.0.3325.78 Mobile Safari\\/537.36
+                    version_name: 
+                      type: integer
+                      description: Current KaW version id.
+                      example: 186757
+  /game/user/get_profile/:
+    post:
+      x-alias: get_profile
+      tags:
+        - user
+      security:
+        - bearerAuth: []
+      deprecated: false
+      description: Lookup a profile by User ID.
+      requestBody:
+        content: 
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              required:
+                - profile_user_id
+              properties:
+                profile_user_id:
+                  type: integer
+                  description: User ID of the target account.
+  /game/user/get_own_profile/:
+    post:
+      x-alias: get_own_profile
+      tags:
+        - user
+      security:
+        - bearerAuth: []
+      deprecated: false
+      description: Lookup the profile of the logged in account. Only access point for certain pieces of data such as your showcase.
+  /game/user/get_profile_by_username/:
+    post:
+      x-alias: get_profile_by_username
+      tags:
+        - user
+      security:
+        - bearerAuth: []
+      deprecated: false
+      description: Lookup a profile by username.
+      requestBody:
+        content: 
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              required:
+                - profile_username
+              properties:
+                profile_username:
+                  type: string
+                  description: The username of the user.
+  /game/quest/get_active_user_quests/:
+    post:
+      x-alias: get_active_user_quests
+      tags:
+        - user
+      security:
+        - bearerAuth: []
+      deprecated: false
+      description: Get active user quests.
+  /game/user/set_status_message/:
+    post:
+      x-alias: set_status_message
+      tags:
+          - user
+      security:
+        - bearerAuth: []
+      deprecated: false
+      description: Set a banner message.
+      requestBody:
+        content: 
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              required:
+                - message
+              properties:
+                message:
+                  type: string
+                  example: "My banner message."
+                  description: The new message.
+  /game/user/get_clan/:
+    post:
+      x-alias: get_allies
+      tags:
+        - user
+      security:
+        - bearerAuth: []
+      deprecated: false
+      description: Hidden allies. Get a players ally list.
+      requestBody:
+        content: 
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              required:
+                - profile_user_id
+              properties:
+                profile_user_id:
+                  type: integer
+                  description: The user ID of the player.
+  /game/user/game/user/get_user_achievements/:
+    post:
+      x-alias: get_achievements
+      tags:
+        - user
+      security:
+        - bearerAuth: []
+      deprecated: false
+      description: Get a players achievments.
+      requestBody:
+        content: 
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              required:
+                - profile_user_id
+              properties:
+                profile_user_id:
+                  type: integer
+                  description: The user ID of the player.
+  /game/user/search_clan_members_by_cost/:
+    post:
+      x-alias: search_allies
+      tags:
+        - allies
+      security:
+        - bearerAuth: []
+      deprecated: false
+      description: Search for allies by cost.
+      requestBody:
+        content: 
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              required:
+                - min_cost
+                - max_cost
+                - limit
+              properties:
+                min_cost:
+                  type: integer
+                  description: The minimum cost.
+                max_cost:
+                  type: integer
+                  description: The maximum cost.
+                offset:
+                  type: integer
+                  description: The offset from the first result.
+                limit:
+                  type: integer
+                  description: Maximum of 25.
+  /game/purchase/buy_clan_member/:
+    post:
+      x-alias: purchase_ally
+      tags:
+        - allies
+      security:
+        - bearerAuth: []
+      deprecated: false
+      description: Purchase an ally.
+      requestBody:
+        content: 
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              required:
+                - clan_member_id
+              properties:
+                clan_member_id:
+                  type: integer
+                  description: The user ID of the ally to purchase.
+  /game/purchase/drop_clan_member/:
+    post:
+      x-alias: drop_ally
+      tags:
+        - allies
+      security:
+        - bearerAuth: []
+      deprecated: false
+      description: Drop an ally.
+      requestBody:
+        content: 
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              required:
+                - clan_member_id
+              properties:
+                clan_member_id:
+                  type: integer
+                  description: The user ID of the ally to drop.
+  /game/purchase/get_drop_clan_member_refund/:
+    post:
+      x-alias: get_ally_drop_value
+      tags:
+        - allies
+      security:
+        - bearerAuth: []
+      deprecated: false
+      description: Get an allies current drop value.
+      requestBody:
+        content: 
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              required:
+                - clan_member_id
+              properties:
+                clan_member_id:
+                  type: integer
+                  description: The user ID of the ally to lookup.
+  /game/fight/attack/:
+    post:
+      x-alias: attack
+      tags:
+        - pvp
+      security:
+        - bearerAuth: []
+      deprecated: false
+      description: PvP Attack.
+      requestBody:
+        content: 
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              required:
+                - defender_id
+              properties:
+                defender_id:
+                  type: integer
+                  description: The user ID of the account to attack.
+  /game/fight/espionage/steal/:
+    post:
+      x-alias: steal
+      tags:
+        - pvp
+      security:
+        - bearerAuth: []
+      deprecated: false
+      description: PvP Steal.
+      requestBody:
+        content: 
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              required:
+                - defender_id
+              properties:
+                defender_id:
+                  type: integer
+                  description: The user ID of the account to steal.
+  /game/fight/espionage/assassinate/:
+    post:
+      x-alias: assassinate
+      tags:
+        - pvp
+      security:
+        - bearerAuth: []
+      deprecated: false
+      description: PvP Assassination.
+      requestBody:
+        content: 
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              required:
+                - defender_id
+              properties:
+                defender_id:
+                  type: integer
+                  description: The user ID of the account to assassinate.
+  /game/fight/espionage/scout/:
+    post:
+      x-alias: scout
+      tags:
+        - pvp
+      security:
+        - bearerAuth: []
+      deprecated: false
+      description: PvP Scout.
+      requestBody:
+        content: 
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              required:
+                - defender_id
+              properties:
+                defender_id:
+                  type: integer
+                  description: The user ID of the account to scout.
+  /game/fight/get_fight_list/:
+    post:
+      x-alias: get_battle_list
+      tags:
+        - pvp
+      security:
+        - bearerAuth: []
+      deprecated: false
+      description: Search the battle list.
+      requestBody:
+        content: 
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              required:
+              - size
+              properties:
+                size:
+                  type: integer
+                  description: Amount of accounts to fetch. Default 25.
+  /game/group/mission/instance/attack/:
+    post:
+      x-alias: attack_epic_battle
+      tags:
+        - mission
+      security:
+        - bearerAuth: []
+      deprecated: false 
+      description: PvE Attack.
+      requestBody:
+        content: 
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              required:
+                - instance_id
+                - equipped_item_id
+                - target
+                - stage
+                - graceful_no_effect
+              properties:
+                instance_id:
+                  type: integer
+                  description: Epic battle instance id. The instance id can be acquired from /game/guild/get_guild:["guild"]["instance"]["id"].
+                equipped_item_id:
+                  type: array
+                  description: List of equipment ids. Acquired from category 13 within the /oauth/ response.
+                target:
+                  type: integer
+                  description: Default - 1.
+                  example: 1
+                stage:
+                  type: integer
+                  description: Default - 1.
+                  example: 1
+                graceful_no_effect:
+                  type: string
+                  description: Default - False.
+                  example: false
+                  enum:
+                    - true
+                    - false
+                  default: false
+  /game/group/mission/instance/assassinate/:
+    post:
+      x-alias: assassinate_epic_battle
+      tags:
+        - mission
+      security:
+        - bearerAuth: []
+      deprecated: false
+      description: PvE Assassination..
+      requestBody:
+        content: 
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              required:
+                - instance_id
+                - equipped_item_id
+                - target
+                - stage
+                - graceful_no_effect
+              properties:
+                instance_id:
+                  type: integer
+                  description: Epic battle instance id. The instance id can be acquired from /game/guild/get_guild:["guild"]["instance"]["id"].
+                equipped_item_id:
+                  type: array
+                  description: List of equipment ids. Acquired from category 13 within the /oauth/ response.
+                target:
+                  type: integer
+                  description: Default - 1.
+                  example: 1
+                stage:
+                  type: integer
+                  description: Default - 1.
+                  example: 1
+                graceful_no_effect:
+                  type: boolean
+                  description: Default - False.
+                  example: false
+  /game/group/mission/instance/steal/:
+    post:
+      x-alias: steal_epic_battle
+      tags:
+        - mission
+      security:
+        - bearerAuth: []
+      deprecated: false 
+      description: PvE Steal.
+      requestBody:
+        content: 
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              required:
+                - instance_id
+                - equipped_item_id
+                - target
+                - stage
+                - graceful_no_effect
+              properties:
+                instance_id:
+                  type: integer
+                  description: Epic battle instance id. The instance id can be acquired from /game/guild/get_guild:["guild"]["instance"]["id"].
+                equipped_item_id:
+                  type: array
+                  description: List of equipment ids. Acquired from category 13 within the /oauth/ response.
+                target:
+                  type: integer
+                  description: Default - 1.
+                  example: 1
+                stage:
+                  type: integer
+                  description: Default - 1.
+                  example: 1
+                graceful_no_effect:
+                  type: string
+                  description: Default - False.
+                  example: false
+                  enum:
+                    - true
+                    - false
+                  default: false
+  /game/group/mission/instance/scout/:
+    post:
+      x-alias: scout_epic_battle
+      tags:
+        - mission
+      security:
+        - bearerAuth: []
+      deprecated: false
+      description: PvE Scout.
+      requestBody:
+        content: 
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              required:
+                - instance_id
+                - equipped_item_id
+                - target
+                - stage
+                - graceful_no_effect
+              properties:
+                instance_id:
+                  type: integer
+                  description: Epic battle instance id. The instance id can be acquired from /game/guild/get_guild:["guild"]["instance"]["id"].
+                equipped_item_id:
+                  type: array
+                  description: List of equipment ids. Acquired from category 13 within the /oauth/ response.
+                target:
+                  type: integer
+                  description: Default - 1.
+                  example: 1
+                stage:
+                  type: integer
+                  description: Default - 1.
+                  example: 1
+                graceful_no_effect:
+                  type: string
+                  description: Default - False.
+                  example: false
+                  enum:
+                    - true
+                    - false
+                  default: false
+  /game/group/mission/instance/item_action/:
+    post:
+      x-alias: item_epic_battle
+      tags:
+        - mission
+      security:
+        - bearerAuth: []
+      deprecated: false
+      description: PvE Item action.
+      requestBody:
+        content: 
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              required:
+                - item_id
+                - instance_id
+                - equipped_item_id
+                - target
+                - stage
+                - graceful_no_effect
+              properties:
+                item_id:
+                  type: integer
+                  description: Item ID to use.
+                instance_id:
+                  type: integer
+                  description: Epic battle instance id. The instance id can be acquired from /game/guild/get_guild:["guild"]["instance"]["id"].
+                equipped_item_id:
+                  type: array
+                  description: List of equipment ids. Acquired from category 13 within the /oauth/ response.
+                target:
+                  type: integer
+                  description: Default - 1.
+                  example: 1
+                stage:
+                  type: integer
+                  description: Default - 1.
+                  example: 1
+                graceful_no_effect:
+                  type: string
+                  description: Default - False.
+                  example: false
+                  enum:
+                    - true
+                    - false
+                  default: false
+  /game/purchase/raze_building/:
+    post:
+      x-alias: sell_building
+      tags:
+        - kingdom
+      security:
+        - bearerAuth: []
+      deprecated: false
+      description: Sell a Building.
+      requestBody:
+        content:
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              required:
+                - world
+                - location
+              properties:
+                world:
+                  type: integer
+                  description: The world ID of the building.
+                location:
+                  type: integer
+                  description: The location ID of the building.
+  /game/purchase/upgrade_building/:
+    post:
+      x-alias: upgrade_building
+      tags:
+        - kingdom
+      security:
+        - bearerAuth: []
+      deprecated: false
+      description: Purchase a Building.
+      requestBody:
+        content:
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              required:
+                - world
+                - location
+                - level
+                - use_token
+              properties:
+                world:
+                  type: integer
+                  description: The world ID of the building.
+                location:
+                  type: integer
+                  description: The location ID of the building.
+                level:
+                  type: integer
+                  description: The level ID of the building.
+                use_token:
+                  type: string
+                  description: Whether to use trader tokens for this purchase.
+                  example: false
+                  enum:
+                    - true
+                    - false
+                  default: false
+  /game/purchase/buy_building/:
+    post:
+      x-alias: purchase_building
+      tags:
+        - kingdom
+      security:
+        - bearerAuth: []
+      deprecated: false
+      description: Upgrade a Building.
+      requestBody:
+        content:
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              required:
+                - world
+                - location
+                - building_id
+                - use_token
+              properties:
+                world:
+                  type: integer
+                  description: The world ID of the building.
+                location:
+                  type: integer
+                  description: The location ID of the building.
+                building_id:
+                  type: integer
+                  description: The ID of the building.
+                use_token:
+                  type: string
+                  description: Whether to use trader tokens for this purchase.
+                  example: false
+                  enum:
+                    - true
+                    - false
+                  default: false
+  /game/purchase/buy_land/:
+    post:
+      x-alias: purchase_land
+      tags:
+        - kingdom
+      security:
+        - bearerAuth: []
+      deprecated: false
+      description: Unlock a new land.
+      requestBody:
+        content:
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              required:
+                - world
+                - location
+              properties:
+                world:
+                  type: integer
+                  description: The world.
+                location:
+                  type: integer
+                  description: The location.
+  /game/group/mission/get_mission/:
+    post:
+      x-alias: get_mission
+      tags:
+        - mission
+      security:
+        - bearerAuth: []
+      deprecated: false
+      description: Get the name and id of the current active EB in a clan.
+      requestBody:
+        content:
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              required:
+                - group_id
+              properties:
+                group_id: 
+                  type: integer
+                  description: The ID of the clan.
+  /game/group/mission/instance/get_target/:
+    post:
+      x-alias: get_target
+      tags: 
+        - mission
+      security:
+        - bearerAuth: []
+      deprecated: false
+      description: Get information on an active EB instance.
+      requestBody:
+        content:
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              required:
+                - instance_id
+                - target
+                - stage
+                - include_initialization_info
+              properties:
+                instance_id:
+                  type: integer
+                  description: The epic battle's instance ID.
+                target:
+                  type: integer
+                  description: Should be "1".
+                stage:
+                  type: integer
+                  description: Should be "1".
+                include_initialization_info: 
+                  type: string
+                  description: true to include additional information. Should be true.
+                  example: true
+                  enum:
+                    - true
+                    - false
+                  default: true
+  /game/guild/get_guild/:
+    post:
+      x-alias: get_guild
+      tags:
+        - guild
+      security:
+        - bearerAuth: []
+      deprecated: false
+      description: Get information on a clan.
+      requestBody:
+        content:
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              required:
+                - guild_id
+              properties:
+                guild_id:
+                  type: integer
+                  description: The ID of the guild to lookup.
+  /game/event/get_progress/:
+    post:
+      x-alias: get_event_progress
+      tags:
+        - event
+      security:
+        - bearerAuth: []
+      deprecated: false
+      description: Get information on progress in an event.
+      requestBody:
+        content:
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              required:
+                - event_id
+              properties:
+                event_id:
+                  type: integer
+                  description: The ID of the event. Should only be the active event.
+  /game/guild/request_join/:
+    post:
+      x-alias: request_join_clan
+      tags:
+        - guild
+      security:
+        - bearerAuth: []
+      deprecated: false
+      description: Request to join a clan.
+      requestBody:
+        content:
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              required:
+                - guild_id
+                - return_profile
+              properties:
+                guild_id:
+                  type: integer
+                  description: The ID of the guild to join.
+                return_profile:
+                  type: string
+                  description: Whether to return the users updated profile.
+                  example: true
+                  enum:
+                    - true
+                    - false
+                  default: true
+  /game/quest/get_user_quest_history/:
+    post:
+      x-alias: get_user_quest_history
+      tags:
+        - quest
+      security:
+        - bearerAuth: []
+      deprecated: false
+      description: Get the users quest history.
+  /game/quest/get_user_quest_task_states/:
+    post:
+      x-alias: get_user_quest_task_states
+      tags:
+        - quest
+      security:
+        - bearerAuth: []
+      deprecated: false
+      description: Get a users quest task states.
+      requestBody:
+        content:
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              required:
+                - receive_group_announcement_enabled
+              properties:
+                receive_group_announcement_enabled:
+                  type: string
+                  description: Dunno.
+                  example: false
+                  enum:
+                    - true
+                    - false
+                  default: false
+  /game/quest/start_questline/:
+    post:
+      x-alias: start_questline
+      tags:
+        - quest
+      security:
+        - bearerAuth: []
+      deprecated: false
+      description: Start a new questline.
+      requestBody:
+        content:
+          application/x-www-form-urlencoded:
+            schema:
+              type: object
+              required:
+                - questline_id
+              properties:
+                questline_id:
+                  type: integer
+                  description: The questline ID to start.
+                

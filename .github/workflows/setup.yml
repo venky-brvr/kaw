@@ -1,0 +1,32 @@
+name: Setup Template
+
+on:
+  workflow_call:
+    inputs:
+      DIRECTORY:
+        required: true
+        type: string
+        description: The root directory of the project to run the CI on.
+      PYTHON_VERSIONS:
+        required: true
+        type: string
+        description: A JSON string of a list of Python versions. Example - "['3.11', '3.12']"
+
+
+jobs:
+  setup:
+    strategy:
+      matrix:
+        version: ['3.11', '3.12']
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Set up Python
+        uses: actions/setup-python@v3
+        with:
+          python-version: ${{ matrix.version }}
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+          pip install -r ${{ inputs.DIRECTORY }}/requirements.txt

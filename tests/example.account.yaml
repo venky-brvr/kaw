@@ -1,0 +1,95 @@
+teansrisotto1@verizonmail.ca:
+  email: "teansrisotto1@verizonmail.ca"
+  clan_name: "Knights in Pyjamas"
+  client_information:
+    android_advertising: "a8a30292-6c87-4011-a7e0-a7df88871402"
+    android_id: "eb4eb14553bcf8d2"
+    app_set_id: "e5055486-b841-4069-b897-b7207e472616"
+    bundle_id: "ata.squid.kaw"
+    country: "CA"
+    dpi: "xhdpi"
+    ether_map:
+      "1": "0E:1E:96:91:9C:B0"
+    hardware_version: "Android|SM-A405FN"
+    language: "en"
+    limit_ad_tracking: false
+    locale: "en_CA"
+    os_build: "Build/SP1A.210812.016"
+    os_name: "Android"
+    os_version: "12"
+    referrer: "utm_source=google-play&utm_medium=organic"
+    screen_size: "screen_large"
+    user_agent: "Mozilla/5.0 (Linux; Android 12; SM-A405FN Build/SP1A.210812.016; wv) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/4.0 Chrome/103.0.5060.53.6 Mobile Safari/604.1"
+    version_name: "4.73"
+  last_applied:
+    Knights in Pyjamas: 75679195.01179348
+  newsfeed_last_viewed: 1692546393
+  password: "R*8J%?0np40)"
+  type: "user"
+  device_id: "e5055486-b841-4069-b897-b7207e472616"
+  proxy: "http://dqtonyta:l9newfx70e7r@45.170.13.131:8157/"
+  refresh_token: "RKIcWFjtCKfO0+wWMjbEVwuWDdFm7CRiLvyoTitWMyYZNsXMLqUxTQ69cpNGMYUdu8a55Q0bQYzW6Mo3ybUP7g=="
+
+exampleuser2@verizonmail.ca:
+  email: "exampleuser2@verizonmail.ca"
+  clan_name: "Warriors of Light"
+  client_information:
+    android_advertising: "b7c30293-7d98-4122-a6d0-b7ef99872503"
+    android_id: "db5fb15564dcf9e3"
+    app_set_id: "f6165597-c952-5170-c998-c8308f573727"
+    bundle_id: "ata.squid.war"
+    country: "US"
+    dpi: "xxhdpi"
+    ether_map:
+      "1": "1F:2F:A7:02:AD:C1"
+    hardware_version: "Android|SM-G975U"
+    language: "en"
+    limit_ad_tracking: false
+    locale: "en_US"
+    os_build: "Build/RP1A.210715.001"
+    os_name: "Android"
+    os_version: "11"
+    referrer: "utm_source=google-play&utm_medium=organic"
+    screen_size: "screen_xlarge"
+    user_agent: "Mozilla/5.0 (Linux; Android 11; SM-G975U Build/RP1A.210715.001; wv) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/4.0 Chrome/103.0.5060.56.7 Mobile Safari/604.1"
+    version_name: "5.23"
+  last_applied:
+    Warriors of Light: 85679195.01179348
+  newsfeed_last_viewed: 1693556393
+  password: "S*7K%?1mr51)"
+  type: "user"
+  device_id: "f6165597-c952-5170-c998-c8308f573727"
+  proxy: "http://abcd1234:xyz7890@23.120.45.110:9158/"
+  refresh_token: "SIKdWFkzDkfP1+xXMkcGVxvYDgGm8DRjMvzoUjwYMyXYOsXYLqYyVQ70dqOHMYVfv9b67R1cRZzY7Np4zcVP8h=="
+
+exampleuser3@verizonmail.ca:
+  email: "exampleuser3@verizonmail.ca"
+  clan_name: "Knights in Pyjamas"
+  client_information:
+    android_advertising: "c9d40394-8f99-5233-b8f1-c9gh01983614"
+    android_id: "fc6gc26675edg0f4"
+    app_set_id: "g7276608-d063-6281-d109-d9419g684838"
+    bundle_id: "ata.squid.guard"
+    country: "UK"
+    dpi: "xxxhdpi"
+    ether_map:
+      "1": "2G:3G:B8:13:BE:D2"
+    hardware_version: "Android|SM-A105FN"
+    language: "en"
+    limit_ad_tracking: false
+    locale: "en_GB"
+    os_build: "Build/RP1A.210715.002"
+    os_name: "Android"
+    os_version: "10"
+    referrer: "utm_source=google-play&utm_medium=organic"
+    screen_size: "screen_xlarge"
+    user_agent: "Mozilla/5.0 (Linux; Android 10; SM-A105FN Build/RP1A.210715.002; wv) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/4.0 Chrome/103.0.5060.57.8 Mobile Safari/604.1"
+    version_name: "6.33"
+  last_applied:
+    Guardians of the Realm: 95679195.01179348
+  newsfeed_last_viewed: 1694566393
+  password: "T*9L%?2nr62)"
+  type: "user"
+  device_id: "g7276608-d063-6281-d109-d9419g684838"
+  proxy: "http://efgh5678:uvw3456@34.130.56.121:9168/"
+  refresh_token: "UJLdWFltDLgP2+zZNkdGWzvZFhGn9ESkMwzoVjxZNzXYPrYZMqZzWR71erPIMYZgw0c78S2dSZzZ8Pq5zdWP9i=="

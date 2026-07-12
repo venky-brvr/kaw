@@ -1,0 +1,42 @@
+name: Test Template
+
+on:
+  workflow_call:
+    inputs:
+      DIRECTORY:
+        required: true
+        type: string
+        description: The root directory of the project to run the CI on.
+      PYTHON_VERSIONS:
+        required: true
+        type: string
+        description: A JSON string of a list of Python versions. Example - "['3.11', '3.12']"
+
+env:
+  SETTINGS_CONFIG: ./template.settings.yaml
+
+jobs:
+  unittest:
+    strategy:
+      matrix:
+        version: ['3.11', '3.12']
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - name: Set up Python
+        uses: actions/setup-python@v3
+        with:
+          python-version: ${{ matrix.version }}
+      - name: Setup
+        run: |
+          pip install -r ${{ inputs.DIRECTORY }}/requirements.txt
+          pip install -r requirements.txt
+          pip install -r requirements-dev.txt
+      - name: Unit Test
+        run : |
+          python -m unittest discover ${{ inputs.DIRECTORY }} 
+      - name: Coverage
+        run : |
+          pip install coverage
+          export SETTINGS_CONFIG="template.settings.yaml" && coverage run --source=${{ inputs.DIRECTORY }} -m unittest discover ${{ inputs.DIRECTORY }}
+          coverage report --fail-under=90

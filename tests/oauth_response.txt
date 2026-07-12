@@ -1,0 +1,6176 @@
+{
+  "offers_info": null,
+  "game_user": {
+    "user_id": 1958538051,
+    "username": "yemelesbum___",
+    "avatar_type": 1,
+    "avatar_id": 83522,
+    "superpower_expire_date": null,
+    "class_id": 83522,
+    "combined_stats": 0,
+    "guild_id": null
+  },
+  "user_items": {
+    "1": [
+      {
+        "id": 586,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1617614371
+      },
+      {
+        "id": 2644,
+        "count": 3,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1695940739
+      },
+      {
+        "id": 105716,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1656106586
+      },
+      {
+        "id": 106437,
+        "count": 3,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1631998414
+      },
+      {
+        "id": 588,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1686581295
+      },
+      {
+        "id": 85822,
+        "count": 10,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1712796446
+      },
+      {
+        "id": 589,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1617572139
+      },
+      {
+        "id": 662,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1645294195
+      },
+      {
+        "id": 668,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1635763942
+      }
+    ],
+    "2": [
+      {
+        "id": 278,
+        "count": 105,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1689167665
+      },
+      {
+        "id": 785,
+        "count": 290,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1697695690
+      },
+      {
+        "id": 279,
+        "count": 161,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1697179406
+      },
+      {
+        "id": 17,
+        "count": 150,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1623686136
+      }
+    ],
+    "3": [
+      {
+        "id": 26,
+        "count": 9464,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1711453694
+      }
+    ],
+    "4": [
+      {
+        "id": 280,
+        "count": 105,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1689167665
+      },
+      {
+        "id": 786,
+        "count": 257,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1697695690
+      },
+      {
+        "id": 21,
+        "count": 100,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1601329351
+      },
+      {
+        "id": 281,
+        "count": 127,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1697179407
+      }
+    ],
+    "5": [
+      {
+        "id": 22,
+        "count": 66,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698833214
+      }
+    ],
+    "6": [
+      {
+        "id": 1,
+        "count": 25,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1612061193
+      },
+      {
+        "id": 1831,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1686593607
+      },
+      {
+        "id": 143678,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1692508044
+      },
+      {
+        "id": 3386,
+        "count": 32,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1712704234
+      },
+      {
+        "id": 155618,
+        "count": 2370,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1712725087
+      },
+      {
+        "id": 141310,
+        "count": 35,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1711309450
+      },
+      {
+        "id": 129624,
+        "count": 225,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1670662740
+      },
+      {
+        "id": 131639,
+        "count": 225,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1675494330
+      },
+      {
+        "id": 147906,
+        "count": 600,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1711309450
+      },
+      {
+        "id": 1895,
+        "count": 63,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1712725087
+      },
+      {
+        "id": 1896,
+        "count": 57,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1712725087
+      },
+      {
+        "id": 1899,
+        "count": 11,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698679961
+      },
+      {
+        "id": 3385,
+        "count": 40,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1711311524
+      },
+      {
+        "id": 3388,
+        "count": 33,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698820648
+      },
+      {
+        "id": 1893,
+        "count": 64,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1712704234
+      },
+      {
+        "id": 1894,
+        "count": 55,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1712704234
+      },
+      {
+        "id": 1898,
+        "count": 53,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1711324845
+      },
+      {
+        "id": 1897,
+        "count": 56,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1712725087
+      },
+      {
+        "id": 3387,
+        "count": 39,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1712725087
+      },
+      {
+        "id": 3389,
+        "count": 35,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698820648
+      },
+      {
+        "id": 3390,
+        "count": 34,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1712704234
+      }
+    ],
+    "7": [
+      {
+        "id": 35,
+        "count": 342,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1712724919
+      }
+    ],
+    "9": [
+      {
+        "id": 155,
+        "count": 18936,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1711309449
+      },
+      {
+        "id": 461,
+        "count": 168,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1711309450
+      },
+      {
+        "id": 462,
+        "count": 105,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1712704234
+      },
+      {
+        "id": 765,
+        "count": 38350,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1712547857
+      },
+      {
+        "id": 49082,
+        "count": 16,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698679961
+      },
+      {
+        "id": 48479,
+        "count": 8,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698790647
+      },
+      {
+        "id": 5584,
+        "count": 14360,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1712547857
+      }
+    ],
+    "12": [
+      {
+        "id": 125481,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1662835570
+      },
+      {
+        "id": 144656,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1695142899
+      },
+      {
+        "id": 145675,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698894902
+      },
+      {
+        "id": 146022,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698894930
+      },
+      {
+        "id": 141159,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1695142887
+      },
+      {
+        "id": 17707,
+        "count": 56,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1677527306
+      },
+      {
+        "id": 145082,
+        "count": 2,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1701021191
+      },
+      {
+        "id": 80710,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1697886968
+      },
+      {
+        "id": 145720,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698894893
+      },
+      {
+        "id": 48480,
+        "count": 10,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698790647
+      },
+      {
+        "id": 144667,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698894880
+      },
+      {
+        "id": 145664,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698894897
+      },
+      {
+        "id": 17705,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1678124903
+      },
+      {
+        "id": 147079,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698894957
+      },
+      {
+        "id": 2845,
+        "count": 48,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1697956270
+      },
+      {
+        "id": 145459,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1701021189
+      },
+      {
+        "id": 142990,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1692508044
+      },
+      {
+        "id": 145731,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698894915
+      },
+      {
+        "id": 146044,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698894885
+      },
+      {
+        "id": 28863,
+        "count": 16,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1687860902
+      },
+      {
+        "id": 28871,
+        "count": 8,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1694896232
+      },
+      {
+        "id": 144375,
+        "count": 4,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1695210700
+      },
+      {
+        "id": 146111,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698894925
+      },
+      {
+        "id": 41789,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1695024962
+      },
+      {
+        "id": 144567,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1695142894
+      },
+      {
+        "id": 141612,
+        "count": 4,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1689922952
+      },
+      {
+        "id": 5364,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698570385
+      },
+      {
+        "id": 28865,
+        "count": 2,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1697768808
+      },
+      {
+        "id": 48481,
+        "count": 5,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698100867
+      },
+      {
+        "id": 147135,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698894948
+      },
+      {
+        "id": 145807,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1701021244
+      },
+      {
+        "id": 2824,
+        "count": 98,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1701021257
+      },
+      {
+        "id": 140117,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1688081824
+      },
+      {
+        "id": 141804,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1695142902
+      },
+      {
+        "id": 146122,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698894952
+      },
+      {
+        "id": 141237,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1695142882
+      },
+      {
+        "id": 28872,
+        "count": 6,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1697162885
+      },
+      {
+        "id": 28875,
+        "count": 3,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1695536492
+      },
+      {
+        "id": 28869,
+        "count": 5,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1695536492
+      },
+      {
+        "id": 28862,
+        "count": 6,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1694896232
+      },
+      {
+        "id": 28864,
+        "count": 9,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1695717279
+      },
+      {
+        "id": 28874,
+        "count": 13,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1697768808
+      },
+      {
+        "id": 28870,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1655050321
+      },
+      {
+        "id": 146078,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698894920
+      },
+      {
+        "id": 144578,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1695142877
+      },
+      {
+        "id": 147124,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698894937
+      },
+      {
+        "id": 147035,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698894943
+      },
+      {
+        "id": 146500,
+        "count": 2,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1701021250
+      },
+      {
+        "id": 145653,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698894890
+      },
+      {
+        "id": 141148,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1695142866
+      },
+      {
+        "id": 65819,
+        "count": 4,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698100867
+      },
+      {
+        "id": 139238,
+        "count": 3,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1693031361
+      },
+      {
+        "id": 141170,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1695142889
+      },
+      {
+        "id": 141893,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1695142873
+      },
+      {
+        "id": 139925,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1687855569
+      },
+      {
+        "id": 140613,
+        "count": 7,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1693031369
+      },
+      {
+        "id": 143682,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1694896013
+      },
+      {
+        "id": 139239,
+        "count": 4,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1686555674
+      },
+      {
+        "id": 145642,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698894909
+      },
+      {
+        "id": 142989,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1693031379
+      },
+      {
+        "id": 147046,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698894899
+      },
+      {
+        "id": 145742,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698894904
+      },
+      {
+        "id": 144589,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698894883
+      },
+      {
+        "id": 147068,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698894933
+      },
+      {
+        "id": 147057,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698894895
+      },
+      {
+        "id": 140195,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1688081826
+      },
+      {
+        "id": 41792,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1701021328
+      },
+      {
+        "id": 141882,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1695142884
+      },
+      {
+        "id": 141248,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1695142897
+      },
+      {
+        "id": 140614,
+        "count": 13,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1689103238
+      },
+      {
+        "id": 139773,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1688081822
+      },
+      {
+        "id": 28866,
+        "count": 9,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1697768808
+      },
+      {
+        "id": 141611,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1693031373
+      },
+      {
+        "id": 146089,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698894941
+      },
+      {
+        "id": 145631,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698894927
+      },
+      {
+        "id": 48520,
+        "count": 5568,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1712547857
+      },
+      {
+        "id": 147157,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698894955
+      },
+      {
+        "id": 17708,
+        "count": 27,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698100865
+      },
+      {
+        "id": 28867,
+        "count": 9,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1680391089
+      },
+      {
+        "id": 145083,
+        "count": 27,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1696437050
+      },
+      {
+        "id": 145808,
+        "count": 12,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1697483178
+      },
+      {
+        "id": 146000,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698894922
+      },
+      {
+        "id": 147902,
+        "count": 2,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1701021254
+      },
+      {
+        "id": 145753,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698894950
+      },
+      {
+        "id": 83510,
+        "count": 78,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1663415640
+      },
+      {
+        "id": 138552,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1693031359
+      },
+      {
+        "id": 141259,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1695142880
+      },
+      {
+        "id": 147113,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698894888
+      },
+      {
+        "id": 147146,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698894945
+      },
+      {
+        "id": 141815,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1695142904
+      },
+      {
+        "id": 126196,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1678146515
+      },
+      {
+        "id": 145709,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698894918
+      },
+      {
+        "id": 76340,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1693031368
+      },
+      {
+        "id": 139924,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1693031364
+      },
+      {
+        "id": 48482,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1688494207
+      },
+      {
+        "id": 144645,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1695142892
+      },
+      {
+        "id": 141226,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1695142870
+      },
+      {
+        "id": 146100,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698894911
+      },
+      {
+        "id": 141181,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1695142875
+      },
+      {
+        "id": 146501,
+        "count": 18,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698758410
+      },
+      {
+        "id": 107836,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1632162539
+      },
+      {
+        "id": 139851,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1688081823
+      },
+      {
+        "id": 146033,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698894935
+      },
+      {
+        "id": 28873,
+        "count": 3,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1688652510
+      },
+      {
+        "id": 28868,
+        "count": 3,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1688652510
+      },
+      {
+        "id": 146011,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698894906
+      }
+    ],
+    "13": [
+      {
+        "id": 1803,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1686593607
+      },
+      {
+        "id": 2014,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1689020341
+      },
+      {
+        "id": 1817,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1686593607
+      },
+      {
+        "id": 2027,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1689020341
+      },
+      {
+        "id": 1057,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1696770265
+      },
+      {
+        "id": 2040,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1689020341
+      },
+      {
+        "id": 1832,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1686593607
+      },
+      {
+        "id": 139952,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1687860902
+      },
+      {
+        "id": 145094,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1695264424
+      },
+      {
+        "id": 49071,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1688646212
+      },
+      {
+        "id": 144389,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1695178025
+      },
+      {
+        "id": 145103,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1696155991
+      },
+      {
+        "id": 284,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1687902123
+      },
+      {
+        "id": 132334,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1688078547
+      },
+      {
+        "id": 144391,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1695019166
+      },
+      {
+        "id": 146529,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1697956347
+      },
+      {
+        "id": 141626,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1689927293
+      },
+      {
+        "id": 1688,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1697324402
+      },
+      {
+        "id": 1603,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1697650840
+      },
+      {
+        "id": 460,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1697179407
+      },
+      {
+        "id": 146514,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1697768808
+      },
+      {
+        "id": 572,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1696579407
+      },
+      {
+        "id": 577,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1696579407
+      },
+      {
+        "id": 140630,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1688972634
+      },
+      {
+        "id": 562,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1695077104
+      },
+      {
+        "id": 140624,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1688207529
+      },
+      {
+        "id": 619,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1689167665
+      },
+      {
+        "id": 624,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1689167665
+      },
+      {
+        "id": 145095,
+        "count": 2,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1695610104
+      }
+    ],
+    "14": [
+      {
+        "id": 83522,
+        "count": 1,
+        "expire_date": null,
+        "world": 1,
+        "location": 13,
+        "last_modified": 1656106586
+      },
+      {
+        "id": 3,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1601329351
+      }
+    ],
+    "18": [
+      {
+        "id": 12256,
+        "count": 10365,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1697790193
+      },
+      {
+        "id": 12255,
+        "count": 4480,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1697732130
+      },
+      {
+        "id": 12258,
+        "count": 7043,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698790647
+      },
+      {
+        "id": 12257,
+        "count": 13108,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1697956270
+      },
+      {
+        "id": 87163,
+        "count": 121,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698797619
+      },
+      {
+        "id": 146498,
+        "count": 12,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1698598972
+      },
+      {
+        "id": 51434,
+        "count": 1,
+        "expire_date": null,
+        "world": 0,
+        "location": 0,
+        "last_modified": 1711311172
+      }
+    ]
+  },
+  "user_item_updates": null,
+  "user_buildings": [
+    {
+      "world": 1,
+      "location": 4096,
+      "id": 1,
+      "level": 3,
+      "unit_count": 0
+    },
+    {
+      "world": 3,
+      "location": 1,
+      "id": 120,
+      "level": 1,
+      "unit_count": 975
+    },
+    {
+      "world": 4,
+      "location": 1,
+      "id": 125,
+      "level": 10,
+      "unit_count": 1100
+    },
+    {
+      "world": 4,
+      "location": 2,
+      "id": 128,
+      "level": 10,
+      "unit_count": 23000
+    },
+    {
+      "world": 4,
+      "location": 4,
+      "id": 128,
+      "level": 10,
+      "unit_count": 23000
+    },
+    {
+      "world": 4,
+      "location": 8,
+      "id": 128,
+      "level": 10,
+      "unit_count": 23000
+    },
+    {
+      "world": 4,
+      "location": 16,
+      "id": 128,
+      "level": 10,
+      "unit_count": 23000
+    },
+    {
+      "world": 4,
+      "location": 32,
+      "id": 126,
+      "level": 10,
+      "unit_count": 1200
+    },
+    {
+      "world": 4,
+      "location": 64,
+      "id": 128,
+      "level": 10,
+      "unit_count": 23000
+    },
+    {
+      "world": 4,
+      "location": 128,
+      "id": 128,
+      "level": 10,
+      "unit_count": 23000
+    },
+    {
+      "world": 4,
+      "location": 256,
+      "id": 128,
+      "level": 10,
+      "unit_count": 23000
+    },
+    {
+      "world": 4,
+      "location": 512,
+      "id": 128,
+      "level": 10,
+      "unit_count": 23000
+    },
+    {
+      "world": 4,
+      "location": 1024,
+      "id": 127,
+      "level": 10,
+      "unit_count": 1100
+    },
+    {
+      "world": 4,
+      "location": 2048,
+      "id": 125,
+      "level": 10,
+      "unit_count": 1100
+    },
+    {
+      "world": 4,
+      "location": 4096,
+      "id": 127,
+      "level": 10,
+      "unit_count": 1100
+    },
+    {
+      "world": 4,
+      "location": 8192,
+      "id": 128,
+      "level": 10,
+      "unit_count": 23000
+    },
+    {
+      "world": 4,
+      "location": 16384,
+      "id": 128,
+      "level": 10,
+      "unit_count": 23000
+    },
+    {
+      "world": 4,
+      "location": 32768,
+      "id": 127,
+      "level": 10,
+      "unit_count": 1100
+    },
+    {
+      "world": 4,
+      "location": 65536,
+      "id": 128,
+      "level": 10,
+      "unit_count": 23000
+    },
+    {
+      "world": 4,
+      "location": 131072,
+      "id": 128,
+      "level": 10,
+      "unit_count": 23000
+    },
+    {
+      "world": 4,
+      "location": 262144,
+      "id": 126,
+      "level": 10,
+      "unit_count": 1200
+    },
+    {
+      "world": 4,
+      "location": 524288,
+      "id": 128,
+      "level": 10,
+      "unit_count": 23000
+    },
+    {
+      "world": 4,
+      "location": 1048576,
+      "id": 125,
+      "level": 10,
+      "unit_count": 1100
+    },
+    {
+      "world": 4,
+      "location": 2097152,
+      "id": 126,
+      "level": 10,
+      "unit_count": 1200
+    },
+    {
+      "world": 4,
+      "location": 4194304,
+      "id": 128,
+      "level": 10,
+      "unit_count": 23000
+    },
+    {
+      "world": 4,
+      "location": 8388608,
+      "id": 128,
+      "level": 10,
+      "unit_count": 23000
+    },
+    {
+      "world": 4,
+      "location": 16777216,
+      "id": 127,
+      "level": 10,
+      "unit_count": 1100
+    },
+    {
+      "world": 5,
+      "location": 1,
+      "id": 140,
+      "level": 10,
+      "unit_count": 23000
+    },
+    {
+      "world": 5,
+      "location": 2,
+      "id": 138,
+      "level": 9,
+      "unit_count": 1175
+    },
+    {
+      "world": 5,
+      "location": 4,
+      "id": 138,
+      "level": 8,
+      "unit_count": 1150
+    },
+    {
+      "world": 5,
+      "location": 8,
+      "id": 140,
+      "level": 10,
+      "unit_count": 23000
+    },
+    {
+      "world": 5,
+      "location": 16,
+      "id": 138,
+      "level": 8,
+      "unit_count": 1150
+    },
+    {
+      "world": 5,
+      "location": 32,
+      "id": 138,
+      "level": 8,
+      "unit_count": 1150
+    },
+    {
+      "world": 5,
+      "location": 64,
+      "id": 140,
+      "level": 10,
+      "unit_count": 23000
+    },
+    {
+      "world": 5,
+      "location": 128,
+      "id": 139,
+      "level": 8,
+      "unit_count": 1050
+    },
+    {
+      "world": 5,
+      "location": 256,
+      "id": 140,
+      "level": 10,
+      "unit_count": 23000
+    },
+    {
+      "world": 5,
+      "location": 512,
+      "id": 140,
+      "level": 10,
+      "unit_count": 23000
+    },
+    {
+      "world": 5,
+      "location": 1024,
+      "id": 139,
+      "level": 9,
+      "unit_count": 1075
+    },
+    {
+      "world": 5,
+      "location": 2048,
+      "id": 140,
+      "level": 10,
+      "unit_count": 23000
+    },
+    {
+      "world": 5,
+      "location": 4096,
+      "id": 139,
+      "level": 8,
+      "unit_count": 1050
+    },
+    {
+      "world": 5,
+      "location": 8192,
+      "id": 137,
+      "level": 8,
+      "unit_count": 1050
+    },
+    {
+      "world": 5,
+      "location": 16384,
+      "id": 140,
+      "level": 9,
+      "unit_count": 22000
+    },
+    {
+      "world": 5,
+      "location": 32768,
+      "id": 140,
+      "level": 10,
+      "unit_count": 23000
+    },
+    {
+      "world": 5,
+      "location": 65536,
+      "id": 140,
+      "level": 10,
+      "unit_count": 23000
+    },
+    {
+      "world": 5,
+      "location": 131072,
+      "id": 140,
+      "level": 9,
+      "unit_count": 22000
+    },
+    {
+      "world": 5,
+      "location": 262144,
+      "id": 138,
+      "level": 8,
+      "unit_count": 1150
+    },
+    {
+      "world": 5,
+      "location": 524288,
+      "id": 140,
+      "level": 9,
+      "unit_count": 22000
+    },
+    {
+      "world": 6,
+      "location": 1,
+      "id": 158,
+      "level": 5,
+      "unit_count": 6500
+    },
+    {
+      "world": 6,
+      "location": 2,
+      "id": 158,
+      "level": 5,
+      "unit_count": 6500
+    },
+    {
+      "world": 6,
+      "location": 4,
+      "id": 158,
+      "level": 5,
+      "unit_count": 6500
+    },
+    {
+      "world": 6,
+      "location": 8,
+      "id": 158,
+      "level": 5,
+      "unit_count": 6500
+    },
+    {
+      "world": 6,
+      "location": 16,
+      "id": 158,
+      "level": 5,
+      "unit_count": 6500
+    },
+    {
+      "world": 6,
+      "location": 32,
+      "id": 158,
+      "level": 5,
+      "unit_count": 6500
+    },
+    {
+      "world": 6,
+      "location": 64,
+      "id": 158,
+      "level": 5,
+      "unit_count": 6500
+    },
+    {
+      "world": 6,
+      "location": 128,
+      "id": 158,
+      "level": 5,
+      "unit_count": 6500
+    },
+    {
+      "world": 7,
+      "location": 1,
+      "id": 164,
+      "level": 5,
+      "unit_count": 8750
+    },
+    {
+      "world": 7,
+      "location": 2,
+      "id": 164,
+      "level": 5,
+      "unit_count": 8750
+    },
+    {
+      "world": 7,
+      "location": 4,
+      "id": 164,
+      "level": 5,
+      "unit_count": 8750
+    },
+    {
+      "world": 7,
+      "location": 8,
+      "id": 162,
+      "level": 5,
+      "unit_count": 1625
+    },
+    {
+      "world": 7,
+      "location": 16,
+      "id": 164,
+      "level": 5,
+      "unit_count": 8750
+    },
+    {
+      "world": 7,
+      "location": 32,
+      "id": 164,
+      "level": 3,
+      "unit_count": 7250
+    },
+    {
+      "world": 7,
+      "location": 16777216,
+      "id": 164,
+      "level": 5,
+      "unit_count": 8750
+    }
+  ],
+  "user_achievements": [
+    {
+      "id": 9,
+      "level": 1,
+      "last_updated": 1701021296
+    },
+    {
+      "id": 2,
+      "level": 2,
+      "last_updated": 1697585113
+    },
+    {
+      "id": 329,
+      "level": 3,
+      "last_updated": 1695940739
+    },
+    {
+      "id": 138,
+      "level": 1,
+      "last_updated": 1695641230
+    },
+    {
+      "id": 542,
+      "level": 5,
+      "last_updated": 1695010811
+    },
+    {
+      "id": 5,
+      "level": 2,
+      "last_updated": 1693506901
+    },
+    {
+      "id": 8,
+      "level": 3,
+      "last_updated": 1688501938
+    },
+    {
+      "id": 4,
+      "level": 5,
+      "last_updated": 1686581295
+    },
+    {
+      "id": 1025,
+      "level": 2,
+      "last_updated": 1686434815
+    },
+    {
+      "id": 47,
+      "level": 6,
+      "last_updated": 1686434814
+    },
+    {
+      "id": 973,
+      "level": 2,
+      "last_updated": 1686434811
+    },
+    {
+      "id": 394,
+      "level": 5,
+      "last_updated": 1685160709
+    },
+    {
+      "id": 213,
+      "level": 5,
+      "last_updated": 1685160693
+    },
+    {
+      "id": 133,
+      "level": 1,
+      "last_updated": 1678078299
+    },
+    {
+      "id": 135,
+      "level": 1,
+      "last_updated": 1650411145
+    },
+    {
+      "id": 132,
+      "level": 3,
+      "last_updated": 1645294195
+    },
+    {
+      "id": 134,
+      "level": 3,
+      "last_updated": 1635763942
+    },
+    {
+      "id": 1,
+      "level": 5,
+      "last_updated": 1617614372
+    },
+    {
+      "id": 3,
+      "level": 5,
+      "last_updated": 1617572139
+    },
+    {
+      "id": 55,
+      "level": 2,
+      "last_updated": 1617049984
+    },
+    {
+      "id": 48,
+      "level": 3,
+      "last_updated": 1617049980
+    },
+    {
+      "id": 12,
+      "level": 5,
+      "last_updated": 1612059013
+    },
+    {
+      "id": 13,
+      "level": 1,
+      "last_updated": 1601329359
+    },
+    {
+      "id": 31,
+      "level": 5,
+      "last_updated": 1601329352
+    },
+    {
+      "id": 7,
+      "level": 5,
+      "last_updated": 1601329352
+    }
+  ],
+  "user_land": {
+    "land_masks": {
+      "1": 33554431,
+      "2": 32767,
+      "3": 33554431,
+      "4": 33554431,
+      "5": 33554431,
+      "6": 1023,
+      "7": 16777727
+    },
+    "next_land_costs": {
+      "1": null,
+      "2": 90000000000,
+      "3": null,
+      "4": null,
+      "5": null,
+      "6": 34500000000000,
+      "7": 29294929517913
+    },
+    "land_list": null,
+    "next_land_cost": null
+  },
+  "bank_account": {
+    "balance": 75952714253936,
+    "points": 0,
+    "vault": 0
+  },
+  "clan_stats": {
+    "count": 3,
+    "max_count": 250,
+    "attack": 7297328,
+    "defense": 6548062,
+    "spy_attack": 9661910,
+    "spy_defense": 10091408,
+    "total_cost": 65005917567908
+  },
+  "guild_info": {
+    "guild_name": null,
+    "guild_id": null,
+    "event_id": null,
+    "event_type": null,
+    "event_state": null,
+    "event_state_start": null,
+    "event_state_end": null,
+    "war_id": null,
+    "war_state": null,
+    "war_state_start": null,
+    "war_state_end": null,
+    "instance_id": null,
+    "instance_state": null,
+    "instance_state_start": null,
+    "instance_state_end": null,
+    "instance_group_mission_id": null,
+    "instance_group_mission_type": null,
+    "active_guild_war_round_status": null,
+    "happy_hours": [],
+    "guild_avatar_id": null,
+    "role": null,
+    "permanent_member_guilds": []
+  },
+  "last_regen": 1712796319,
+  "server_time": 1712796447.995501,
+  "couple_info": null,
+  "events_info": [
+    {
+      "id": 1776651217,
+      "item_id": 155619,
+      "name": "Bee 2",
+      "emergency_message": "Beeholder Revealed Leaderboard",
+      "url": "http://",
+      "start_date": 1712170800,
+      "end_date": 1713380400,
+      "clean_up_date": 1713466800,
+      "leaderboard_types": [
+        {
+          "id": 2006369000,
+          "type": 1,
+          "name": "Event Leaders",
+          "is_prominent": false,
+          "sort_rank": 1
+        },
+        {
+          "id": 2006369001,
+          "type": 3,
+          "name": "Your Ranking",
+          "is_prominent": false,
+          "sort_rank": 1
+        }
+      ],
+      "progress_bar": null,
+      "rewards": [
+        {
+          "id": 2008231002,
+          "reward_type": 1,
+          "cut_off": 10,
+          "reward_items": {
+            "35": 15,
+            "461": 150,
+            "462": 150,
+            "1662": 5,
+            "2824": 3,
+            "2845": 3,
+            "48479": 10,
+            "77531": 5,
+            "77532": 25,
+            "77533": 50,
+            "87163": 25,
+            "146496": 20,
+            "155646": 1,
+            "156055": 1,
+            "156066": 1,
+            "156133": 1,
+            "156144": 1
+          },
+          "guild_reward_items": {},
+          "reward_achievements": {},
+          "reward_points": 0,
+          "reward_balance": 0,
+          "name": "Top 10",
+          "sort_rank": 2008231002,
+          "title": "Top 10 Beeholder Revealed collectors"
+        },
+        {
+          "id": 2008231001,
+          "reward_type": 1,
+          "cut_off": 50,
+          "reward_items": {
+            "35": 10,
+            "461": 75,
+            "462": 75,
+            "1662": 4,
+            "2824": 2,
+            "2845": 2,
+            "48479": 7,
+            "77531": 5,
+            "77532": 25,
+            "87163": 20,
+            "146496": 15,
+            "156055": 1,
+            "156133": 1
+          },
+          "guild_reward_items": {},
+          "reward_achievements": {},
+          "reward_points": 0,
+          "reward_balance": 0,
+          "name": "Top 50",
+          "sort_rank": 2008231001,
+          "title": "Top 50 Beeholder Revealed collectors"
+        },
+        {
+          "id": 2008231000,
+          "reward_type": 1,
+          "cut_off": 100,
+          "reward_items": {
+            "35": 5,
+            "461": 25,
+            "462": 25,
+            "1662": 3,
+            "2824": 1,
+            "2845": 1,
+            "48479": 4,
+            "77531": 5,
+            "87163": 15,
+            "146496": 10,
+            "156055": 1
+          },
+          "guild_reward_items": {},
+          "reward_achievements": {},
+          "reward_points": 0,
+          "reward_balance": 0,
+          "name": "Top 100",
+          "sort_rank": 2008231000,
+          "title": "Top 100 Beeholder Revealed collectors"
+        },
+        {
+          "id": 2008231003,
+          "reward_type": 1,
+          "cut_off": 250,
+          "reward_items": {
+            "35": 3,
+            "461": 15,
+            "462": 15,
+            "2824": 1,
+            "41792": 2,
+            "48479": 2,
+            "77531": 5,
+            "87163": 10,
+            "146496": 5
+          },
+          "guild_reward_items": {},
+          "reward_achievements": {},
+          "reward_points": 0,
+          "reward_balance": 0,
+          "name": "Top 250",
+          "sort_rank": 2008231003,
+          "title": "Top 250 Beeholder Revealed collectors"
+        }
+      ],
+      "requirements_json": "",
+      "details": "Beeholder Revealed Leaderboard",
+      "npc_avatar_id": 45,
+      "asset_id": 32,
+      "event_dialogues": [
+        {
+          "id": 27748,
+          "conversation_id": 1776651217,
+          "npc_avatar_id": 35,
+          "section": 0,
+          "index": 1,
+          "category": 0,
+          "content": "Your Majesty, collect Beeholder Revealed to compete with the other Kingdoms for top rewards!",
+          "heading": null,
+          "notification": null,
+          "source": 1,
+          "notification_type": null
+        }
+      ],
+      "start_reward_date": 1713381000,
+      "is_guild_event": false
+    },
+    {
+      "id": 1777699793,
+      "item_id": 33429,
+      "name": "War (Bee 2)",
+      "emergency_message": "Victory Token Leaderboard",
+      "url": "http://",
+      "start_date": 1712170800,
+      "end_date": 1713380400,
+      "clean_up_date": 1713466800,
+      "leaderboard_types": [
+        {
+          "id": 2006369002,
+          "type": 1,
+          "name": "Event Leaders",
+          "is_prominent": false,
+          "sort_rank": 1
+        },
+        {
+          "id": 2006369003,
+          "type": 3,
+          "name": "Your Ranking",
+          "is_prominent": false,
+          "sort_rank": 1
+        }
+      ],
+      "progress_bar": null,
+      "rewards": [
+        {
+          "id": 2008231006,
+          "reward_type": 1,
+          "cut_off": 10,
+          "reward_items": {
+            "35": 20,
+            "461": 300,
+            "462": 300,
+            "1662": 5,
+            "2824": 5,
+            "2845": 5,
+            "3033": 1,
+            "48479": 10,
+            "49581": 5,
+            "87163": 20,
+            "146496": 10,
+            "155646": 1
+          },
+          "guild_reward_items": {},
+          "reward_achievements": {},
+          "reward_points": 0,
+          "reward_balance": 0,
+          "name": "Top 10",
+          "sort_rank": 2008231006,
+          "title": "Top 10 Victory Token collectors"
+        },
+        {
+          "id": 2008231005,
+          "reward_type": 1,
+          "cut_off": 50,
+          "reward_items": {
+            "35": 10,
+            "461": 200,
+            "462": 200,
+            "1662": 4,
+            "2824": 2,
+            "2845": 2,
+            "3033": 1,
+            "48479": 5,
+            "49581": 3,
+            "87163": 15,
+            "146496": 5
+          },
+          "guild_reward_items": {},
+          "reward_achievements": {},
+          "reward_points": 0,
+          "reward_balance": 0,
+          "name": "Top 50",
+          "sort_rank": 2008231005,
+          "title": "Top 50 Victory Token collectors"
+        },
+        {
+          "id": 2008231004,
+          "reward_type": 1,
+          "cut_off": 100,
+          "reward_items": {
+            "35": 6,
+            "461": 100,
+            "462": 100,
+            "1662": 3,
+            "2824": 2,
+            "3035": 1,
+            "48479": 2,
+            "49581": 1,
+            "87163": 10,
+            "146496": 3
+          },
+          "guild_reward_items": {},
+          "reward_achievements": {},
+          "reward_points": 0,
+          "reward_balance": 0,
+          "name": "Top 100",
+          "sort_rank": 2008231004,
+          "title": "Top 100 Victory Token collectors"
+        },
+        {
+          "id": 2008231007,
+          "reward_type": 1,
+          "cut_off": 500,
+          "reward_items": {
+            "35": 3,
+            "461": 50,
+            "462": 50,
+            "2824": 1,
+            "48479": 1,
+            "87163": 5
+          },
+          "guild_reward_items": {},
+          "reward_achievements": {},
+          "reward_points": 0,
+          "reward_balance": 0,
+          "name": "Top 500",
+          "sort_rank": 2008231007,
+          "title": "Top 500 Victory Token collectors"
+        }
+      ],
+      "requirements_json": "",
+      "details": "Victory Token Leaderboard",
+      "npc_avatar_id": 28,
+      "asset_id": 32,
+      "event_dialogues": [
+        {
+          "id": 27749,
+          "conversation_id": 1777699793,
+          "npc_avatar_id": 28,
+          "section": 0,
+          "index": 1,
+          "category": 0,
+          "content": "Your Majesty, we have been receiving messages from neighboring kingdoms...",
+          "heading": null,
+          "notification": null,
+          "source": 1,
+          "notification_type": null
+        },
+        {
+          "id": 27750,
+          "conversation_id": 1777699793,
+          "npc_avatar_id": 28,
+          "section": 1,
+          "index": 2,
+          "category": 0,
+          "content": "They are requesting our aid in the ongoing war!",
+          "heading": null,
+          "notification": null,
+          "source": 1,
+          "notification_type": null
+        },
+        {
+          "id": 27751,
+          "conversation_id": 1777699793,
+          "npc_avatar_id": 35,
+          "section": 2,
+          "index": 3,
+          "category": 0,
+          "content": "It would be in our best interests to pool our might and strike before the war reaches our borders, My Liege.",
+          "heading": null,
+          "notification": null,
+          "source": 1,
+          "notification_type": null
+        },
+        {
+          "id": 27752,
+          "conversation_id": 1777699793,
+          "npc_avatar_id": 64,
+          "section": 3,
+          "index": 4,
+          "category": 0,
+          "content": "Very well! Let us ride!",
+          "heading": null,
+          "notification": null,
+          "source": 1,
+          "notification_type": null
+        }
+      ],
+      "start_reward_date": 1713381000,
+      "is_guild_event": false
+    }
+  ],
+  "events_progress": [
+    {
+      "event_id": 1776651217,
+      "is_guild_event": false,
+      "user_item_count": 0,
+      "guild_item_count": 0,
+      "current_rank": null,
+      "top_collectors_progress": {
+        "10": 437667,
+        "50": 238344,
+        "100": 165738,
+        "250": 104292
+      },
+      "current_reward_tier_id": null,
+      "reward_available": false,
+      "reward_collected": false
+    },
+    {
+      "event_id": 1777699793,
+      "is_guild_event": false,
+      "user_item_count": 0,
+      "guild_item_count": 0,
+      "current_rank": null,
+      "top_collectors_progress": {
+        "10": 6741,
+        "50": 2550,
+        "100": 1254,
+        "500": 1
+      },
+      "current_reward_tier_id": null,
+      "reward_available": false,
+      "reward_collected": false
+    }
+  ],
+  "uncollected_rewards_count": 0,
+  "user_timer_boxes": [],
+  "user_timer_pets": [],
+  "user_companions": [],
+  "user_companion_skins": [],
+  "unread_items": [
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 48520,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 2824,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 48480,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 2845,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 76340,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 107836,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 28867,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 28863,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 28871,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 41792,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 28864,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 28870,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 28874,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 125481,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 83510,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 28862,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 28869,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 28875,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 139239,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 139238,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 139925,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 139924,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 28865,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 140614,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 140613,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 28866,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 28868,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 28873,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 141612,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 141611,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 142990,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 138552,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 142989,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 143682,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 144375,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 41789,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 145082,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 145083,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 65819,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 145807,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 145808,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 28872,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 146501,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 146500,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 80710,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 5364,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 145459,
+      "unit_type": 1,
+      "is_unread": true
+    },
+    {
+      "game_id": 1,
+      "user_id": 1958538051,
+      "unit_id": 147902,
+      "unit_type": 1,
+      "is_unread": true
+    }
+  ],
+  "pinned_items": [],
+  "user_timer_box_individual": null,
+  "user_video_ad_remaining_watch_counts": {
+    "regen": 3
+  },
+  "version": 186881,
+  "new_items": [],
+  "new_buildings": [],
+  "new_achievements": [],
+  "new_wheel_rewards": [],
+  "new_equipment_location_configs": [],
+  "new_npc_avatars": [],
+  "new_static_questlines": [],
+  "new_collection_packs": [],
+  "new_chat_channels": [],
+  "new_companions": [],
+  "new_companion_level_tracks": [],
+  "new_companion_requirement_tracks": [],
+  "new_companion_skins": [],
+  "new_competitions": [],
+  "new_marketplace_sections": [],
+  "new_incrementer_items": [],
+  "new_competition_randomized_properties": [],
+  "tutorial": false,
+  "chat_ping_rate": 5,
+  "notices_ping_rate": 20,
+  "private_message_ping_rate": 5,
+  "group_mission_target_ping_rate": 20,
+  "group_mission_log_ping_rate": 10,
+  "notices_last_viewed_id": 68208,
+  "regen_interval": 300,
+  "session_id": null,
+  "media_domain": "media.kingdomsatwar.com",
+  "last_viewed_world": 3,
+  "startup_notice": null,
+  "ssk": null,
+  "equipment_locations": [],
+  "channels": [
+    20
+  ],
+  "use_ips": true,
+  "ssl_behaviour": 0,
+  "enable_pimd_dorm": false,
+  "total_number_of_lands": null,
+  "video_reward_compensation": 0,
+  "wheel_spin_cost": 0,
+  "periodic_reward_next_collection_date": null,
+  "allow_video_rewards": null,
+  "user_store_promo": {
+    "game_id": 1,
+    "user_id": 1958538051,
+    "promo_track": "tuna_starter_and_daily",
+    "progression_level": 0,
+    "start_time": 1601329351,
+    "end_time": null,
+    "product_id": "kaw.promo.massivestarterpack5x",
+    "priority": 1,
+    "resource": "starter_pack_5x",
+    "promo_type": null
+  },
+  "disable_happy_hour": false,
+  "video_ad_priority_list": [],
+  "lowland_item_stats_buckets": {
+    "0": 0,
+    "50000000": 1,
+    "75000000": 2,
+    "100000000": 3,
+    "125000000": 4,
+    "150000000": 5,
+    "175000000": 6,
+    "200000000": 7,
+    "250000000": 8,
+    "300000000": 9,
+    "350000000": 10
+  },
+  "lowland_clan_stats_buckets": {
+    "0": 0,
+    "250000": 1,
+    "1000000": 2,
+    "3500000": 3,
+    "10000000": 4,
+    "25000000": 5,
+    "50000000": 6,
+    "100000000": 7,
+    "250000000": 8,
+    "500000000": 9,
+    "2000000000": 10
+  },
+  "questlines": {
+    "4300": {
+      "id": 4300,
+      "category": 44,
+      "sort_rank": 106,
+      "requirements_json": "{\"user_items\": {\"all\": [{\"eq\": [\"148677\", 1]}, {\"eq\":[\"148725\", 1]},  {\"eq\":[\"148737\", 1]}, {\"eq\":[\"148749\", 1]}]}}",
+      "period_start_date": 1700499600,
+      "period_end_date": 1732132800,
+      "next_period_start_date": null,
+      "start_date": 1700499600,
+      "end_date": 1732132800,
+      "duration": null,
+      "interval": null,
+      "active": true,
+      "has_essential_questlinks": false,
+      "version": 99244681,
+      "quests": {
+        "17435": {
+          "id": 17435,
+          "questline_id": 4300,
+          "category": 44,
+          "sort_rank": 6,
+          "asset_id": 1,
+          "duration": null,
+          "min_tasks_completed": 1,
+          "success_quest_id": null,
+          "start_costs": [],
+          "collect_costs": [],
+          "rewards": [
+            {
+              "id": 53020,
+              "quest_id": 17435,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 148750,
+              "item_count": 1
+            }
+          ],
+          "invisible_rewards": [],
+          "unrewards": [],
+          "summary": "Complete 1000 Attacks in Epic Battles AND 1000 Attacks in PvP Battle",
+          "details": "You must prove you're worthy to find the Enchanted piece of equipment",
+          "success_message": "You've proven your worth as a warrior!",
+          "failure_message": "Augh...augh...the agony of defeat! Maybe next time...",
+          "auto_start": true,
+          "questlinks": [],
+          "tasks": {
+            "20128": {
+              "id": 20128,
+              "quest_id": 17435,
+              "sort_rank": 1,
+              "optional": false,
+              "initial_source": 0,
+              "progress_type": 16,
+              "progress_id": 0,
+              "progress_goal": 1000,
+              "progress_parameter_json": null,
+              "summary": "Attacks 1000 times in Epic Battles AND",
+              "details": "You can do this on any Epic Battle."
+            },
+            "20129": {
+              "id": 20129,
+              "quest_id": 17435,
+              "sort_rank": 2,
+              "optional": false,
+              "initial_source": 0,
+              "progress_type": 39,
+              "progress_id": 0,
+              "progress_goal": 1000,
+              "progress_parameter_json": null,
+              "summary": "Attack 1000 times in PvP Battle",
+              "details": "Successfully Attack players in Battle"
+            }
+          }
+        }
+      }
+    },
+    "4301": {
+      "id": 4301,
+      "category": 35,
+      "sort_rank": 107,
+      "requirements_json": "{\"user_items\": {\"all\": [{\"eq\": [\"148761\", 1]}, {\"eq\":[\"148641\", 1]},  {\"eq\":[\"148653\", 1]}, {\"eq\":[\"148701\", 1]}]}}",
+      "period_start_date": 1700499600,
+      "period_end_date": 1732132800,
+      "next_period_start_date": null,
+      "start_date": 1700499600,
+      "end_date": 1732132800,
+      "duration": null,
+      "interval": null,
+      "active": true,
+      "has_essential_questlinks": false,
+      "version": 99244681,
+      "quests": {
+        "17436": {
+          "id": 17436,
+          "questline_id": 4301,
+          "category": 35,
+          "sort_rank": 6,
+          "asset_id": 1,
+          "duration": null,
+          "min_tasks_completed": 1,
+          "success_quest_id": null,
+          "start_costs": [],
+          "collect_costs": [],
+          "rewards": [
+            {
+              "id": 53021,
+              "quest_id": 17436,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 148702,
+              "item_count": 1
+            }
+          ],
+          "invisible_rewards": [],
+          "unrewards": [],
+          "summary": "Complete 1500 Actions in Epic Battles AND 1500 Actions in PvP Battle",
+          "details": "You must prove you're worthy to find the Enchanted piece of equipment",
+          "success_message": "You've proven your worth as a warrior!",
+          "failure_message": "Augh...augh...the agony of defeat! Maybe next time...",
+          "auto_start": true,
+          "questlinks": [],
+          "tasks": {
+            "20130": {
+              "id": 20130,
+              "quest_id": 17436,
+              "sort_rank": 1,
+              "optional": false,
+              "initial_source": 0,
+              "progress_type": 48,
+              "progress_id": 0,
+              "progress_goal": 1500,
+              "progress_parameter_json": null,
+              "summary": "Do 1500 actions in Epic Battles AND",
+              "details": "You can do this on any Epic Battle."
+            },
+            "20131": {
+              "id": 20131,
+              "quest_id": 17436,
+              "sort_rank": 2,
+              "optional": false,
+              "initial_source": 0,
+              "progress_type": 70,
+              "progress_id": 0,
+              "progress_goal": 1500,
+              "progress_parameter_json": null,
+              "summary": "Do 1500 actions in PvP Battle",
+              "details": "Sucessfully perform any action from Battle with another player"
+            }
+          }
+        }
+      }
+    },
+    "4302": {
+      "id": 4302,
+      "category": 45,
+      "sort_rank": 108,
+      "requirements_json": "{\"user_items\": {\"all\": [{\"eq\": [\"148773\", 1]}, {\"eq\":[\"148713\", 1]},  {\"eq\":[\"148689\", 1]}, {\"eq\":[\"148665\", 1]}]}}",
+      "period_start_date": 1700499600,
+      "period_end_date": 1732132800,
+      "next_period_start_date": null,
+      "start_date": 1700499600,
+      "end_date": 1732132800,
+      "duration": null,
+      "interval": null,
+      "active": true,
+      "has_essential_questlinks": false,
+      "version": 99244681,
+      "quests": {
+        "17437": {
+          "id": 17437,
+          "questline_id": 4302,
+          "category": 45,
+          "sort_rank": 6,
+          "asset_id": 1,
+          "duration": null,
+          "min_tasks_completed": 1,
+          "success_quest_id": null,
+          "start_costs": [],
+          "collect_costs": [],
+          "rewards": [
+            {
+              "id": 53022,
+              "quest_id": 17437,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 148666,
+              "item_count": 1
+            }
+          ],
+          "invisible_rewards": [],
+          "unrewards": [],
+          "summary": "Complete 1000 Assassinates in Epic Battles AND 500 Assassinates in PvP Battle",
+          "details": "You must prove you're worthy to find the Enchanted piece of equipment",
+          "success_message": "You've proven your worth as a spy!",
+          "failure_message": "Augh...augh...the agony of defeat! Maybe next time...",
+          "auto_start": true,
+          "questlinks": [],
+          "tasks": {
+            "20132": {
+              "id": 20132,
+              "quest_id": 17437,
+              "sort_rank": 1,
+              "optional": false,
+              "initial_source": 0,
+              "progress_type": 18,
+              "progress_id": 0,
+              "progress_goal": 1000,
+              "progress_parameter_json": null,
+              "summary": "Assassinate 1000 times in Epic Battles AND",
+              "details": "You can do this on any Epic Battle."
+            },
+            "20133": {
+              "id": 20133,
+              "quest_id": 17437,
+              "sort_rank": 2,
+              "optional": false,
+              "initial_source": 0,
+              "progress_type": 41,
+              "progress_id": 0,
+              "progress_goal": 500,
+              "progress_parameter_json": null,
+              "summary": "Assassinate 500 times in PvP Battle",
+              "details": "Successfully Assassinate players in Battle"
+            }
+          }
+        }
+      }
+    },
+    "4420": {
+      "id": 4420,
+      "category": 45,
+      "sort_rank": 101,
+      "requirements_json": null,
+      "period_start_date": 1712170800,
+      "period_end_date": 1713380400,
+      "next_period_start_date": null,
+      "start_date": 1712170800,
+      "end_date": 1713380400,
+      "duration": null,
+      "interval": null,
+      "active": true,
+      "has_essential_questlinks": false,
+      "version": 83439944,
+      "quests": {
+        "18023": {
+          "id": 18023,
+          "questline_id": 4420,
+          "category": 45,
+          "sort_rank": 1,
+          "asset_id": 32,
+          "duration": null,
+          "min_tasks_completed": 1,
+          "success_quest_id": 18024,
+          "start_costs": [],
+          "collect_costs": [],
+          "rewards": [
+            {
+              "id": 55390,
+              "quest_id": 18023,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 5584,
+              "item_count": 300
+            },
+            {
+              "id": 55391,
+              "quest_id": 18023,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 17363,
+              "item_count": 1
+            },
+            {
+              "id": 55392,
+              "quest_id": 18023,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48520,
+              "item_count": 5
+            }
+          ],
+          "invisible_rewards": [],
+          "unrewards": [],
+          "summary": "Collect 500 Beeholder Revealed",
+          "details": "The tunnels into the Sunswarm hive...Maaku, take in the sunlight before we enter...it may be awhile before we see it again.",
+          "success_message": "The walls of these tunnels are haphazard, but intricate and sturdy...these bugs are efficient if nothing else.",
+          "failure_message": "(The Sunswarm is held back from the city, but their tunnels are sealed while the hivemind prepares to attack once again.)",
+          "auto_start": true,
+          "questlinks": [],
+          "tasks": {
+            "20919": {
+              "id": 20919,
+              "quest_id": 18023,
+              "sort_rank": 1,
+              "optional": false,
+              "initial_source": 155619,
+              "progress_type": 1,
+              "progress_id": 155619,
+              "progress_goal": 500,
+              "progress_parameter_json": null,
+              "summary": "Collect 500 Beeholder Revealed",
+              "details": "Complete Epic Battles to earn Guard Bee Attack and Worker Bee Attack which combine into Beeholder Revealed, or complete Wars to get Beeholder Revealed"
+            }
+          }
+        },
+        "18024": {
+          "id": 18024,
+          "questline_id": 4420,
+          "category": 139,
+          "sort_rank": 2,
+          "asset_id": 32,
+          "duration": null,
+          "min_tasks_completed": 1,
+          "success_quest_id": 18025,
+          "start_costs": [],
+          "collect_costs": [],
+          "rewards": [
+            {
+              "id": 55393,
+              "quest_id": 18024,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 5584,
+              "item_count": 400
+            },
+            {
+              "id": 55394,
+              "quest_id": 18024,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 12256,
+              "item_count": 50
+            },
+            {
+              "id": 55395,
+              "quest_id": 18024,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 12255,
+              "item_count": 80
+            },
+            {
+              "id": 55396,
+              "quest_id": 18024,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48520,
+              "item_count": 5
+            },
+            {
+              "id": 55397,
+              "quest_id": 18024,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 461,
+              "item_count": 25
+            },
+            {
+              "id": 55398,
+              "quest_id": 18024,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 462,
+              "item_count": 25
+            }
+          ],
+          "invisible_rewards": [],
+          "unrewards": [],
+          "summary": "Collect 1,300 Beeholder Revealed",
+          "details": "THANNA..! STOP BEFORE YOU STE-",
+          "success_message": "(A giant worker bee springs from its hiding spot underneath the tunnel floor! It makes a beeline for Thanna!)",
+          "failure_message": "(The Sunswarm is held back from the city, but their tunnels are sealed while the hivemind prepares to attack once again.)",
+          "auto_start": true,
+          "questlinks": [],
+          "tasks": {
+            "20920": {
+              "id": 20920,
+              "quest_id": 18024,
+              "sort_rank": 2,
+              "optional": false,
+              "initial_source": 155619,
+              "progress_type": 1,
+              "progress_id": 155619,
+              "progress_goal": 1300,
+              "progress_parameter_json": null,
+              "summary": "Collect 1,300 Beeholder Revealed",
+              "details": "Complete Epic Battles to earn Guard Bee Attack and Worker Bee Attack which combine into Beeholder Revealed, or complete Wars to get Beeholder Revealed"
+            }
+          }
+        },
+        "18025": {
+          "id": 18025,
+          "questline_id": 4420,
+          "category": 139,
+          "sort_rank": 3,
+          "asset_id": 32,
+          "duration": null,
+          "min_tasks_completed": 1,
+          "success_quest_id": 18026,
+          "start_costs": [],
+          "collect_costs": [],
+          "rewards": [
+            {
+              "id": 55399,
+              "quest_id": 18025,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 5584,
+              "item_count": 500
+            },
+            {
+              "id": 55400,
+              "quest_id": 18025,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 155989,
+              "item_count": 1
+            },
+            {
+              "id": 55401,
+              "quest_id": 18025,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 156067,
+              "item_count": 1
+            },
+            {
+              "id": 55402,
+              "quest_id": 18025,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 35,
+              "item_count": 1
+            },
+            {
+              "id": 55403,
+              "quest_id": 18025,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 12257,
+              "item_count": 100
+            },
+            {
+              "id": 55404,
+              "quest_id": 18025,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 12256,
+              "item_count": 200
+            },
+            {
+              "id": 55405,
+              "quest_id": 18025,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48520,
+              "item_count": 50
+            },
+            {
+              "id": 55406,
+              "quest_id": 18025,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 461,
+              "item_count": 25
+            },
+            {
+              "id": 55407,
+              "quest_id": 18025,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 462,
+              "item_count": 25
+            },
+            {
+              "id": 55408,
+              "quest_id": 18025,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 17363,
+              "item_count": 1
+            }
+          ],
+          "invisible_rewards": [],
+          "unrewards": [],
+          "summary": "Collect 2,500 Beeholder Revealed",
+          "details": "(Maaku pounces on the bee, sinking his claws into its thorax and pulling it down to the ground.)",
+          "success_message": "(The bee struggles to sting Maaku, but not before his blade pierces it in the skull.)",
+          "failure_message": "(The Sunswarm is held back from the city, but their tunnels are sealed while the hivemind prepares to attack once again.)",
+          "auto_start": true,
+          "questlinks": [],
+          "tasks": {
+            "20921": {
+              "id": 20921,
+              "quest_id": 18025,
+              "sort_rank": 3,
+              "optional": false,
+              "initial_source": 155619,
+              "progress_type": 1,
+              "progress_id": 155619,
+              "progress_goal": 2500,
+              "progress_parameter_json": null,
+              "summary": "Collect 2,500 Beeholder Revealed",
+              "details": "Complete Epic Battles to earn Guard Bee Attack and Worker Bee Attack which combine into Beeholder Revealed, or complete Wars to get Beeholder Revealed"
+            }
+          }
+        },
+        "18026": {
+          "id": 18026,
+          "questline_id": 4420,
+          "category": 45,
+          "sort_rank": 4,
+          "asset_id": 32,
+          "duration": null,
+          "min_tasks_completed": 1,
+          "success_quest_id": 18027,
+          "start_costs": [],
+          "collect_costs": [],
+          "rewards": [
+            {
+              "id": 55409,
+              "quest_id": 18026,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 5584,
+              "item_count": 600
+            },
+            {
+              "id": 55410,
+              "quest_id": 18026,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 156000,
+              "item_count": 1
+            },
+            {
+              "id": 55411,
+              "quest_id": 18026,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 156078,
+              "item_count": 1
+            },
+            {
+              "id": 55412,
+              "quest_id": 18026,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 35,
+              "item_count": 1
+            },
+            {
+              "id": 55413,
+              "quest_id": 18026,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 2824,
+              "item_count": 1
+            },
+            {
+              "id": 55414,
+              "quest_id": 18026,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 12258,
+              "item_count": 50
+            },
+            {
+              "id": 55415,
+              "quest_id": 18026,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 12257,
+              "item_count": 200
+            },
+            {
+              "id": 55416,
+              "quest_id": 18026,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48520,
+              "item_count": 75
+            },
+            {
+              "id": 55417,
+              "quest_id": 18026,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 461,
+              "item_count": 25
+            },
+            {
+              "id": 55418,
+              "quest_id": 18026,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 462,
+              "item_count": 25
+            }
+          ],
+          "invisible_rewards": [],
+          "unrewards": [],
+          "summary": "Collect 5,000 Beeholder Revealed",
+          "details": "(Thanna is stunned at the swift action Maaku took to protect her from the insect.)",
+          "success_message": "Maaku...how did you know that bug was there? From my view it looked like solid ground!",
+          "failure_message": "(The Sunswarm is held back from the city, but their tunnels are sealed while the hivemind prepares to attack once again.)",
+          "auto_start": true,
+          "questlinks": [],
+          "tasks": {
+            "20922": {
+              "id": 20922,
+              "quest_id": 18026,
+              "sort_rank": 4,
+              "optional": false,
+              "initial_source": 155619,
+              "progress_type": 1,
+              "progress_id": 155619,
+              "progress_goal": 5000,
+              "progress_parameter_json": null,
+              "summary": "Collect 5,000 Beeholder Revealed",
+              "details": "Complete Epic Battles to earn Guard Bee Attack and Worker Bee Attack which combine into Beeholder Revealed, or complete Wars to get Beeholder Revealed"
+            }
+          }
+        },
+        "18027": {
+          "id": 18027,
+          "questline_id": 4420,
+          "category": 139,
+          "sort_rank": 5,
+          "asset_id": 32,
+          "duration": null,
+          "min_tasks_completed": 1,
+          "success_quest_id": 18028,
+          "start_costs": [],
+          "collect_costs": [],
+          "rewards": [
+            {
+              "id": 55419,
+              "quest_id": 18027,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 5584,
+              "item_count": 700
+            },
+            {
+              "id": 55420,
+              "quest_id": 18027,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 156011,
+              "item_count": 1
+            },
+            {
+              "id": 55421,
+              "quest_id": 18027,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 156089,
+              "item_count": 1
+            },
+            {
+              "id": 55422,
+              "quest_id": 18027,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48480,
+              "item_count": 1
+            },
+            {
+              "id": 55423,
+              "quest_id": 18027,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 35,
+              "item_count": 1
+            },
+            {
+              "id": 55424,
+              "quest_id": 18027,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 2845,
+              "item_count": 1
+            },
+            {
+              "id": 55425,
+              "quest_id": 18027,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 12258,
+              "item_count": 150
+            },
+            {
+              "id": 55426,
+              "quest_id": 18027,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 12257,
+              "item_count": 275
+            },
+            {
+              "id": 55427,
+              "quest_id": 18027,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48520,
+              "item_count": 150
+            },
+            {
+              "id": 55428,
+              "quest_id": 18027,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 461,
+              "item_count": 25
+            },
+            {
+              "id": 55429,
+              "quest_id": 18027,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 462,
+              "item_count": 25
+            },
+            {
+              "id": 55430,
+              "quest_id": 18027,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 17363,
+              "item_count": 1
+            }
+          ],
+          "invisible_rewards": [],
+          "unrewards": [],
+          "summary": "Collect 9,000 Beeholder Revealed",
+          "details": "I could hear the ground becoming more hollow with each step you took and...it just made my hairs stand on end.",
+          "success_message": "Before I knew it the bee attacked and I needed to protect you...like instinct.",
+          "failure_message": "(The Sunswarm is held back from the city, but their tunnels are sealed while the hivemind prepares to attack once again.)",
+          "auto_start": true,
+          "questlinks": [],
+          "tasks": {
+            "20923": {
+              "id": 20923,
+              "quest_id": 18027,
+              "sort_rank": 5,
+              "optional": false,
+              "initial_source": 155619,
+              "progress_type": 1,
+              "progress_id": 155619,
+              "progress_goal": 9000,
+              "progress_parameter_json": null,
+              "summary": "Collect 9,000 Beeholder Revealed",
+              "details": "Complete Epic Battles to earn Guard Bee Attack and Worker Bee Attack which combine into Beeholder Revealed, or complete Wars to get Beeholder Revealed"
+            }
+          }
+        },
+        "18028": {
+          "id": 18028,
+          "questline_id": 4420,
+          "category": 45,
+          "sort_rank": 6,
+          "asset_id": 32,
+          "duration": null,
+          "min_tasks_completed": 1,
+          "success_quest_id": 18029,
+          "start_costs": [],
+          "collect_costs": [],
+          "rewards": [
+            {
+              "id": 55431,
+              "quest_id": 18028,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 5584,
+              "item_count": 800
+            },
+            {
+              "id": 55432,
+              "quest_id": 18028,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 156022,
+              "item_count": 1
+            },
+            {
+              "id": 55433,
+              "quest_id": 18028,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 156100,
+              "item_count": 1
+            },
+            {
+              "id": 55434,
+              "quest_id": 18028,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48480,
+              "item_count": 2
+            },
+            {
+              "id": 55435,
+              "quest_id": 18028,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 35,
+              "item_count": 1
+            },
+            {
+              "id": 55436,
+              "quest_id": 18028,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 2824,
+              "item_count": 1
+            },
+            {
+              "id": 55437,
+              "quest_id": 18028,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 12258,
+              "item_count": 200
+            },
+            {
+              "id": 55438,
+              "quest_id": 18028,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 12259,
+              "item_count": 100
+            },
+            {
+              "id": 55439,
+              "quest_id": 18028,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48520,
+              "item_count": 200
+            },
+            {
+              "id": 55440,
+              "quest_id": 18028,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 461,
+              "item_count": 25
+            },
+            {
+              "id": 55441,
+              "quest_id": 18028,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 462,
+              "item_count": 25
+            },
+            {
+              "id": 55442,
+              "quest_id": 18028,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 17363,
+              "item_count": 1
+            }
+          ],
+          "invisible_rewards": [],
+          "unrewards": [],
+          "summary": "Collect 15,000 Beeholder Revealed",
+          "details": "Your instinct may have just saved me from a brutal death. I'm grateful to you for that. But I don't like owing favors...",
+          "success_message": "Now, we need to continue into this hive...you should take the lead to listen for more traps.",
+          "failure_message": "(The Sunswarm is held back from the city, but their tunnels are sealed while the hivemind prepares to attack once again.)",
+          "auto_start": true,
+          "questlinks": [],
+          "tasks": {
+            "20924": {
+              "id": 20924,
+              "quest_id": 18028,
+              "sort_rank": 6,
+              "optional": false,
+              "initial_source": 155619,
+              "progress_type": 1,
+              "progress_id": 155619,
+              "progress_goal": 15000,
+              "progress_parameter_json": null,
+              "summary": "Collect 15,000 Beeholder Revealed",
+              "details": "Complete Epic Battles to earn Guard Bee Attack and Worker Bee Attack which combine into Beeholder Revealed, or complete Wars to get Beeholder Revealed"
+            }
+          }
+        },
+        "18029": {
+          "id": 18029,
+          "questline_id": 4420,
+          "category": 139,
+          "sort_rank": 7,
+          "asset_id": 32,
+          "duration": null,
+          "min_tasks_completed": 1,
+          "success_quest_id": 18030,
+          "start_costs": [],
+          "collect_costs": [],
+          "rewards": [
+            {
+              "id": 55443,
+              "quest_id": 18029,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48479,
+              "item_count": 1
+            },
+            {
+              "id": 55444,
+              "quest_id": 18029,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 156033,
+              "item_count": 1
+            },
+            {
+              "id": 55445,
+              "quest_id": 18029,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 156111,
+              "item_count": 1
+            },
+            {
+              "id": 55446,
+              "quest_id": 18029,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48480,
+              "item_count": 7
+            },
+            {
+              "id": 55447,
+              "quest_id": 18029,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 35,
+              "item_count": 1
+            },
+            {
+              "id": 55448,
+              "quest_id": 18029,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 2824,
+              "item_count": 1
+            },
+            {
+              "id": 55449,
+              "quest_id": 18029,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48520,
+              "item_count": 275
+            },
+            {
+              "id": 55450,
+              "quest_id": 18029,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 12258,
+              "item_count": 300
+            },
+            {
+              "id": 55451,
+              "quest_id": 18029,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 12259,
+              "item_count": 200
+            },
+            {
+              "id": 55452,
+              "quest_id": 18029,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 461,
+              "item_count": 25
+            },
+            {
+              "id": 55453,
+              "quest_id": 18029,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 462,
+              "item_count": 25
+            }
+          ],
+          "invisible_rewards": [],
+          "unrewards": [],
+          "summary": "Collect 24,000 Beeholder Revealed",
+          "details": "(As the pair reach the inner chamber, they witness a disturbing insectoid creature at its center.)",
+          "success_message": "(Sticky strands of honey pulsate and sway from its body, each strand holding an eyeball. Suddenly, the eyes turn to them.)",
+          "failure_message": "(The Sunswarm is held back from the city, but their tunnels are sealed while the hivemind prepares to attack once again.)",
+          "auto_start": true,
+          "questlinks": [],
+          "tasks": {
+            "20925": {
+              "id": 20925,
+              "quest_id": 18029,
+              "sort_rank": 7,
+              "optional": false,
+              "initial_source": 155619,
+              "progress_type": 1,
+              "progress_id": 155619,
+              "progress_goal": 24000,
+              "progress_parameter_json": null,
+              "summary": "Collect 24,000 Beeholder Revealed",
+              "details": "Complete Epic Battles to earn Guard Bee Attack and Worker Bee Attack which combine into Beeholder Revealed, or complete Wars to get Beeholder Revealed"
+            }
+          }
+        },
+        "18030": {
+          "id": 18030,
+          "questline_id": 4420,
+          "category": 45,
+          "sort_rank": 8,
+          "asset_id": 32,
+          "duration": null,
+          "min_tasks_completed": 1,
+          "success_quest_id": 18031,
+          "start_costs": [],
+          "collect_costs": [],
+          "rewards": [
+            {
+              "id": 55454,
+              "quest_id": 18030,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 5584,
+              "item_count": 500
+            },
+            {
+              "id": 55455,
+              "quest_id": 18030,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48479,
+              "item_count": 1
+            },
+            {
+              "id": 55456,
+              "quest_id": 18030,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 156044,
+              "item_count": 1
+            },
+            {
+              "id": 55457,
+              "quest_id": 18030,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48480,
+              "item_count": 12
+            },
+            {
+              "id": 55458,
+              "quest_id": 18030,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 35,
+              "item_count": 2
+            },
+            {
+              "id": 55459,
+              "quest_id": 18030,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 2845,
+              "item_count": 1
+            },
+            {
+              "id": 55460,
+              "quest_id": 18030,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48520,
+              "item_count": 375
+            },
+            {
+              "id": 55461,
+              "quest_id": 18030,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 51434,
+              "item_count": 200
+            },
+            {
+              "id": 55462,
+              "quest_id": 18030,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 12259,
+              "item_count": 250
+            },
+            {
+              "id": 55463,
+              "quest_id": 18030,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 461,
+              "item_count": 25
+            },
+            {
+              "id": 55464,
+              "quest_id": 18030,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 462,
+              "item_count": 25
+            },
+            {
+              "id": 55465,
+              "quest_id": 18030,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 17363,
+              "item_count": 1
+            }
+          ],
+          "invisible_rewards": [],
+          "unrewards": [],
+          "summary": "Collect 37,500 Beeholder Revealed",
+          "details": "(Buzzing radiates from the tunnels as guardian bees surround Thanna and Maaku.)",
+          "success_message": "MAAKU..! I'LL HOLD OFF THE GUARDS! YOU NEED TO TAKE THAT THING DOWN NOW!!",
+          "failure_message": "(The Sunswarm is held back from the city, but their tunnels are sealed while the hivemind prepares to attack once again.)",
+          "auto_start": true,
+          "questlinks": [],
+          "tasks": {
+            "20926": {
+              "id": 20926,
+              "quest_id": 18030,
+              "sort_rank": 8,
+              "optional": false,
+              "initial_source": 155619,
+              "progress_type": 1,
+              "progress_id": 155619,
+              "progress_goal": 37500,
+              "progress_parameter_json": null,
+              "summary": "Collect 37,500 Beeholder Revealed",
+              "details": "Complete Epic Battles to earn Guard Bee Attack and Worker Bee Attack which combine into Beeholder Revealed, or complete Wars to get Beeholder Revealed"
+            }
+          }
+        },
+        "18031": {
+          "id": 18031,
+          "questline_id": 4420,
+          "category": 139,
+          "sort_rank": 9,
+          "asset_id": 32,
+          "duration": null,
+          "min_tasks_completed": 1,
+          "success_quest_id": 18032,
+          "start_costs": [],
+          "collect_costs": [],
+          "rewards": [
+            {
+              "id": 55466,
+              "quest_id": 18031,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 5584,
+              "item_count": 500
+            },
+            {
+              "id": 55467,
+              "quest_id": 18031,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48479,
+              "item_count": 2
+            },
+            {
+              "id": 55468,
+              "quest_id": 18031,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 156122,
+              "item_count": 1
+            },
+            {
+              "id": 55469,
+              "quest_id": 18031,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48480,
+              "item_count": 18
+            },
+            {
+              "id": 55470,
+              "quest_id": 18031,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 141312,
+              "item_count": 1
+            },
+            {
+              "id": 55471,
+              "quest_id": 18031,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48520,
+              "item_count": 450
+            },
+            {
+              "id": 55472,
+              "quest_id": 18031,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 2824,
+              "item_count": 1
+            },
+            {
+              "id": 55473,
+              "quest_id": 18031,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 461,
+              "item_count": 25
+            },
+            {
+              "id": 55474,
+              "quest_id": 18031,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 462,
+              "item_count": 25
+            },
+            {
+              "id": 55475,
+              "quest_id": 18031,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 17363,
+              "item_count": 1
+            },
+            {
+              "id": 55476,
+              "quest_id": 18031,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 12259,
+              "item_count": 300
+            },
+            {
+              "id": 55477,
+              "quest_id": 18031,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 51434,
+              "item_count": 400
+            },
+            {
+              "id": 55478,
+              "quest_id": 18031,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 35,
+              "item_count": 2
+            },
+            {
+              "id": 55479,
+              "quest_id": 18031,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 87163,
+              "item_count": 15
+            }
+          ],
+          "invisible_rewards": [],
+          "unrewards": [],
+          "summary": "Collect 60,000 Beeholder Revealed",
+          "details": "(Thanna engages the guards whilst Maaku deftly dodges past them and makes his way towards the creature.)",
+          "success_message": "(A swift slice from his blade cuts through the honey strands, causing the eyes connected to them to rot away.)",
+          "failure_message": "(The Sunswarm is held back from the city, but their tunnels are sealed while the hivemind prepares to attack once again.)",
+          "auto_start": true,
+          "questlinks": [],
+          "tasks": {
+            "20927": {
+              "id": 20927,
+              "quest_id": 18031,
+              "sort_rank": 9,
+              "optional": false,
+              "initial_source": 155619,
+              "progress_type": 1,
+              "progress_id": 155619,
+              "progress_goal": 60000,
+              "progress_parameter_json": null,
+              "summary": "Collect 60,000 Beeholder Revealed",
+              "details": "Complete Epic Battles to earn Guard Bee Attack and Worker Bee Attack which combine into Beeholder Revealed, or complete Wars to get Beeholder Revealed"
+            }
+          }
+        },
+        "18032": {
+          "id": 18032,
+          "questline_id": 4420,
+          "category": 45,
+          "sort_rank": 10,
+          "asset_id": 32,
+          "duration": null,
+          "min_tasks_completed": 1,
+          "success_quest_id": null,
+          "start_costs": [],
+          "collect_costs": [],
+          "rewards": [
+            {
+              "id": 55480,
+              "quest_id": 18032,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48479,
+              "item_count": 4
+            },
+            {
+              "id": 55481,
+              "quest_id": 18032,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 142297,
+              "item_count": 1
+            },
+            {
+              "id": 55482,
+              "quest_id": 18032,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 87163,
+              "item_count": 15
+            },
+            {
+              "id": 55483,
+              "quest_id": 18032,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 76340,
+              "item_count": 1
+            },
+            {
+              "id": 55484,
+              "quest_id": 18032,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 141312,
+              "item_count": 3
+            },
+            {
+              "id": 55485,
+              "quest_id": 18032,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48480,
+              "item_count": 25
+            },
+            {
+              "id": 55486,
+              "quest_id": 18032,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 461,
+              "item_count": 50
+            },
+            {
+              "id": 55487,
+              "quest_id": 18032,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 462,
+              "item_count": 50
+            },
+            {
+              "id": 55488,
+              "quest_id": 18032,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 17363,
+              "item_count": 1
+            },
+            {
+              "id": 55489,
+              "quest_id": 18032,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48520,
+              "item_count": 600
+            },
+            {
+              "id": 55490,
+              "quest_id": 18032,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 35,
+              "item_count": 3
+            },
+            {
+              "id": 55491,
+              "quest_id": 18032,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 155,
+              "item_count": 25
+            },
+            {
+              "id": 55492,
+              "quest_id": 18032,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 45851,
+              "item_count": 1
+            },
+            {
+              "id": 55493,
+              "quest_id": 18032,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 146496,
+              "item_count": 5
+            }
+          ],
+          "invisible_rewards": [],
+          "unrewards": [],
+          "summary": "Collect 100,000 Beeholder Revealed",
+          "details": "(The creature recoils and falls motionless. With the hive mind destroyed, the guards stop their attack against Thanna.)",
+          "success_message": "Swift work yet again, Maaku. You have truly proven yourself here today and saved your people. Let us head back to the city.",
+          "failure_message": "(The Sunswarm is held back from the city, but their tunnels are sealed while the hivemind prepares to attack once again.)",
+          "auto_start": true,
+          "questlinks": [],
+          "tasks": {
+            "20928": {
+              "id": 20928,
+              "quest_id": 18032,
+              "sort_rank": 10,
+              "optional": false,
+              "initial_source": 155619,
+              "progress_type": 1,
+              "progress_id": 155619,
+              "progress_goal": 100000,
+              "progress_parameter_json": null,
+              "summary": "Collect 100,000 Beeholder Revealed",
+              "details": "Complete Epic Battles to earn Guard Bee Attack and Worker Bee Attack which combine into Beeholder Revealed, or complete Wars to get Beeholder Revealed"
+            }
+          }
+        }
+      },
+      "requirements_met": true
+    },
+    "4421": {
+      "id": 4421,
+      "category": 35,
+      "sort_rank": 102,
+      "requirements_json": "{\"user_items\": {\"ge\": [\"155619\", 2000]}}",
+      "period_start_date": 1712257200,
+      "period_end_date": 1713380400,
+      "next_period_start_date": null,
+      "start_date": 1712257200,
+      "end_date": 1713380400,
+      "duration": null,
+      "interval": null,
+      "active": true,
+      "has_essential_questlinks": false,
+      "version": 83439944,
+      "quests": {
+        "18033": {
+          "id": 18033,
+          "questline_id": 4421,
+          "category": 35,
+          "sort_rank": 1,
+          "asset_id": 13,
+          "duration": null,
+          "min_tasks_completed": 1,
+          "success_quest_id": null,
+          "start_costs": [],
+          "collect_costs": [],
+          "rewards": [
+            {
+              "id": 55494,
+              "quest_id": 18033,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 87163,
+              "item_count": 10
+            },
+            {
+              "id": 55495,
+              "quest_id": 18033,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 41789,
+              "item_count": 1
+            },
+            {
+              "id": 55496,
+              "quest_id": 18033,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 35,
+              "item_count": 5
+            }
+          ],
+          "invisible_rewards": [],
+          "unrewards": [],
+          "summary": "Make a choice: Easy, Medium, or Hard. \n***You can go back and complete each difficulty***",
+          "details": "Make a choice: Easy, Medium, or Hard. \n***You can go back and complete each difficulty***",
+          "success_message": "A great success, My Lord! Please enjoy these rewards!",
+          "failure_message": "There is more to do here. We must not give up yet...",
+          "auto_start": true,
+          "questlinks": [
+            {
+              "id": 1762,
+              "game_id": 1,
+              "from_quest_id": 18033,
+              "to_quest_id": 18034,
+              "cost_type": 1,
+              "cost_id": null,
+              "cost": null,
+              "sort_rank": 1,
+              "choice_text": "Easy Difficulty",
+              "reward_items": []
+            },
+            {
+              "id": 1763,
+              "game_id": 1,
+              "from_quest_id": 18033,
+              "to_quest_id": 18037,
+              "cost_type": 1,
+              "cost_id": null,
+              "cost": null,
+              "sort_rank": 2,
+              "choice_text": "Medium Difficulty",
+              "reward_items": []
+            },
+            {
+              "id": 1764,
+              "game_id": 1,
+              "from_quest_id": 18033,
+              "to_quest_id": 18040,
+              "cost_type": 1,
+              "cost_id": null,
+              "cost": null,
+              "sort_rank": 3,
+              "choice_text": "Hard Difficulty",
+              "reward_items": []
+            }
+          ],
+          "tasks": {}
+        },
+        "18034": {
+          "id": 18034,
+          "questline_id": 4421,
+          "category": 35,
+          "sort_rank": 2,
+          "asset_id": 13,
+          "duration": null,
+          "min_tasks_completed": 1,
+          "success_quest_id": 18035,
+          "start_costs": [],
+          "collect_costs": [],
+          "rewards": [
+            {
+              "id": 55497,
+              "quest_id": 18034,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48480,
+              "item_count": 1
+            },
+            {
+              "id": 55498,
+              "quest_id": 18034,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 12257,
+              "item_count": 150
+            },
+            {
+              "id": 55499,
+              "quest_id": 18034,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48520,
+              "item_count": 50
+            }
+          ],
+          "invisible_rewards": [],
+          "unrewards": [],
+          "summary": "Collect 1,000 Bee-ting Them Back!",
+          "details": "The first wave of the Sunswarm army is upon us! Hold them back with all your might!",
+          "success_message": "That swarm was far too easy to repel...it is likely they were simply poking at our defences to identify a weakness.",
+          "failure_message": "There is more to do here. We must not give up yet...",
+          "auto_start": true,
+          "questlinks": [],
+          "tasks": {
+            "20929": {
+              "id": 20929,
+              "quest_id": 18034,
+              "sort_rank": 1,
+              "optional": false,
+              "initial_source": 155620,
+              "progress_type": 1,
+              "progress_id": 155620,
+              "progress_goal": 1000,
+              "progress_parameter_json": null,
+              "summary": "Collect 1,000 Bee-ting Them Back!",
+              "details": "I've heard some Epic Battles may be dropping these..."
+            }
+          }
+        },
+        "18035": {
+          "id": 18035,
+          "questline_id": 4421,
+          "category": 35,
+          "sort_rank": 3,
+          "asset_id": 13,
+          "duration": null,
+          "min_tasks_completed": 2,
+          "success_quest_id": 18036,
+          "start_costs": [],
+          "collect_costs": [],
+          "rewards": [
+            {
+              "id": 55500,
+              "quest_id": 18035,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48480,
+              "item_count": 2
+            },
+            {
+              "id": 55501,
+              "quest_id": 18035,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 12257,
+              "item_count": 220
+            },
+            {
+              "id": 55502,
+              "quest_id": 18035,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48520,
+              "item_count": 75
+            },
+            {
+              "id": 55503,
+              "quest_id": 18035,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 35,
+              "item_count": 1
+            }
+          ],
+          "invisible_rewards": [],
+          "unrewards": [],
+          "summary": "Collect 3,500 Bee-ting Them Back! AND have 10 allies OR complete 40 PvP actions",
+          "details": "Another wave of insects is closing in! Weapons at the ready!",
+          "success_message": "We held them back...but there is a contingent of soldiers trapped outside the walls. They will be easy pickings...",
+          "failure_message": "There is more to do here. We must not give up yet...",
+          "auto_start": true,
+          "questlinks": [],
+          "tasks": {
+            "20930": {
+              "id": 20930,
+              "quest_id": 18035,
+              "sort_rank": 1,
+              "optional": false,
+              "initial_source": 155620,
+              "progress_type": 1,
+              "progress_id": 155620,
+              "progress_goal": 3500,
+              "progress_parameter_json": null,
+              "summary": "Collect 3,500 Bee-ting Them Back!",
+              "details": "I've heard some Epic Battles may be dropping these..."
+            },
+            "20931": {
+              "id": 20931,
+              "quest_id": 18035,
+              "sort_rank": 2,
+              "optional": true,
+              "initial_source": 0,
+              "progress_type": 56,
+              "progress_id": 0,
+              "progress_goal": 10,
+              "progress_parameter_json": null,
+              "summary": "Have 10 allies OR",
+              "details": "You need to currently own at least 10 allies."
+            },
+            "20932": {
+              "id": 20932,
+              "quest_id": 18035,
+              "sort_rank": 3,
+              "optional": true,
+              "initial_source": 0,
+              "progress_type": 70,
+              "progress_id": 0,
+              "progress_goal": 40,
+              "progress_parameter_json": null,
+              "summary": "Complete 40 PVP actions",
+              "details": "These actions must be successful."
+            }
+          }
+        },
+        "18036": {
+          "id": 18036,
+          "questline_id": 4421,
+          "category": 35,
+          "sort_rank": 4,
+          "asset_id": 13,
+          "duration": null,
+          "min_tasks_completed": 2,
+          "success_quest_id": 18033,
+          "start_costs": [],
+          "collect_costs": [],
+          "rewards": [
+            {
+              "id": 55504,
+              "quest_id": 18036,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48480,
+              "item_count": 2
+            },
+            {
+              "id": 55505,
+              "quest_id": 18036,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 12257,
+              "item_count": 260
+            },
+            {
+              "id": 55506,
+              "quest_id": 18036,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48520,
+              "item_count": 100
+            },
+            {
+              "id": 55507,
+              "quest_id": 18036,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 65819,
+              "item_count": 1
+            }
+          ],
+          "invisible_rewards": [],
+          "unrewards": [],
+          "summary": "Collect 5,000 Bee-ting Them Back! AND open a box",
+          "details": "Here they come again! We must meet them in the open battlefield in order to save those soldiers!",
+          "success_message": "Excellent work! They're buzzing away for dear life! I dare say the walls will be safe for a time now...",
+          "failure_message": "There is more to do here. We must not give up yet...",
+          "auto_start": true,
+          "questlinks": [],
+          "tasks": {
+            "20933": {
+              "id": 20933,
+              "quest_id": 18036,
+              "sort_rank": 1,
+              "optional": false,
+              "initial_source": 155620,
+              "progress_type": 1,
+              "progress_id": 155620,
+              "progress_goal": 5000,
+              "progress_parameter_json": null,
+              "summary": "Collect 5,000 Bee-ting Them Back!",
+              "details": "I've heard some Epic Battles may be dropping these..."
+            },
+            "20934": {
+              "id": 20934,
+              "quest_id": 18036,
+              "sort_rank": 2,
+              "optional": true,
+              "initial_source": 0,
+              "progress_type": 15,
+              "progress_id": 155615,
+              "progress_goal": 1,
+              "progress_parameter_json": null,
+              "summary": "Open a Buzzing Box OR",
+              "details": "You will need to open a Buzzing Box to continue on with this legend."
+            },
+            "20935": {
+              "id": 20935,
+              "quest_id": 18036,
+              "sort_rank": 3,
+              "optional": true,
+              "initial_source": 0,
+              "progress_type": 15,
+              "progress_id": 155616,
+              "progress_goal": 1,
+              "progress_parameter_json": null,
+              "summary": "Open a Royal Buzzing Box",
+              "details": "You will need to open a Royal Buzzing Box to continue on with this legend."
+            }
+          }
+        },
+        "18037": {
+          "id": 18037,
+          "questline_id": 4421,
+          "category": 44,
+          "sort_rank": 5,
+          "asset_id": 35,
+          "duration": null,
+          "min_tasks_completed": 1,
+          "success_quest_id": 18038,
+          "start_costs": [],
+          "collect_costs": [],
+          "rewards": [
+            {
+              "id": 55508,
+              "quest_id": 18037,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48480,
+              "item_count": 1
+            },
+            {
+              "id": 55509,
+              "quest_id": 18037,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 12258,
+              "item_count": 200
+            },
+            {
+              "id": 55510,
+              "quest_id": 18037,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48520,
+              "item_count": 150
+            },
+            {
+              "id": 55511,
+              "quest_id": 18037,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 5584,
+              "item_count": 50
+            }
+          ],
+          "invisible_rewards": [],
+          "unrewards": [],
+          "summary": "Collect 5,000 Honey-Soaked Battlefield",
+          "details": "CHARGE TROOPS!! NO NECTAR DRINKING CARAPACE-FOR-BRAINS BEES WILL BE DEFEATING US TODAY!",
+          "success_message": "KEEP SMACKING THEM DOWN LIKE HOUSE FLIES! THEY CAN'T BREAK THROUGH OUR RANKS!",
+          "failure_message": "There is more to do here. We must not give up yet...",
+          "auto_start": true,
+          "questlinks": [],
+          "tasks": {
+            "20936": {
+              "id": 20936,
+              "quest_id": 18037,
+              "sort_rank": 1,
+              "optional": false,
+              "initial_source": 155621,
+              "progress_type": 1,
+              "progress_id": 155621,
+              "progress_goal": 5000,
+              "progress_parameter_json": null,
+              "summary": "Collect 5,000 Honey-Soaked Battlefield",
+              "details": "I've heard some Epic Battles may be dropping these..."
+            }
+          }
+        },
+        "18038": {
+          "id": 18038,
+          "questline_id": 4421,
+          "category": 44,
+          "sort_rank": 6,
+          "asset_id": 35,
+          "duration": null,
+          "min_tasks_completed": 2,
+          "success_quest_id": 18039,
+          "start_costs": [],
+          "collect_costs": [],
+          "rewards": [
+            {
+              "id": 55512,
+              "quest_id": 18038,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48480,
+              "item_count": 3
+            },
+            {
+              "id": 55513,
+              "quest_id": 18038,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 12258,
+              "item_count": 400
+            },
+            {
+              "id": 55514,
+              "quest_id": 18038,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48520,
+              "item_count": 175
+            },
+            {
+              "id": 55515,
+              "quest_id": 18038,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 35,
+              "item_count": 1
+            }
+          ],
+          "invisible_rewards": [],
+          "unrewards": [],
+          "summary": "Collect 10,000 Honey-Soaked Battlefield AND have 35 allies OR complete 110 PvP actions",
+          "details": "WHAT!? They're just...flying over us now!? QUICKLY! CHASE THEM DOWN BEFORE THEY REACH THE WALLS!",
+          "success_message": "Brannyn's forces were able to hold the walls, but now we are stuck out here like sitting cats with another swarm incoming!",
+          "failure_message": "There is more to do here. We must not give up yet...",
+          "auto_start": true,
+          "questlinks": [],
+          "tasks": {
+            "20937": {
+              "id": 20937,
+              "quest_id": 18038,
+              "sort_rank": 1,
+              "optional": false,
+              "initial_source": 155621,
+              "progress_type": 1,
+              "progress_id": 155621,
+              "progress_goal": 10000,
+              "progress_parameter_json": null,
+              "summary": "Collect 10,000 Honey-Soaked Battlefield",
+              "details": "I've heard some Epic Battles may be dropping these..."
+            },
+            "20938": {
+              "id": 20938,
+              "quest_id": 18038,
+              "sort_rank": 2,
+              "optional": true,
+              "initial_source": 0,
+              "progress_type": 56,
+              "progress_id": 0,
+              "progress_goal": 35,
+              "progress_parameter_json": null,
+              "summary": "Have 35 allies OR",
+              "details": "You need to currently own at least 35 allies."
+            },
+            "20939": {
+              "id": 20939,
+              "quest_id": 18038,
+              "sort_rank": 3,
+              "optional": true,
+              "initial_source": 0,
+              "progress_type": 70,
+              "progress_id": 0,
+              "progress_goal": 110,
+              "progress_parameter_json": null,
+              "summary": "Complete 110 PVP actions",
+              "details": "These actions must be successful."
+            }
+          }
+        },
+        "18039": {
+          "id": 18039,
+          "questline_id": 4421,
+          "category": 44,
+          "sort_rank": 7,
+          "asset_id": 35,
+          "duration": null,
+          "min_tasks_completed": 2,
+          "success_quest_id": 18033,
+          "start_costs": [],
+          "collect_costs": [],
+          "rewards": [
+            {
+              "id": 55516,
+              "quest_id": 18039,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48480,
+              "item_count": 4
+            },
+            {
+              "id": 55517,
+              "quest_id": 18039,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 12259,
+              "item_count": 150
+            },
+            {
+              "id": 55518,
+              "quest_id": 18039,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48520,
+              "item_count": 225
+            },
+            {
+              "id": 55519,
+              "quest_id": 18039,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 12258,
+              "item_count": 700
+            },
+            {
+              "id": 55520,
+              "quest_id": 18039,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 65819,
+              "item_count": 1
+            }
+          ],
+          "invisible_rewards": [],
+          "unrewards": [],
+          "summary": "Collect 15,000 Honey-Soaked Battlefield AND open a box",
+          "details": "The commander is bringing his troops out here to assist us! Prepare for the final battle!",
+          "success_message": "Jolly good work you lot! BUT NEXT TIME STAY OUT OF OUR WAY, COMMANDER!",
+          "failure_message": "There is more to do here. We must not give up yet...",
+          "auto_start": true,
+          "questlinks": [],
+          "tasks": {
+            "20940": {
+              "id": 20940,
+              "quest_id": 18039,
+              "sort_rank": 1,
+              "optional": false,
+              "initial_source": 155621,
+              "progress_type": 1,
+              "progress_id": 155621,
+              "progress_goal": 15000,
+              "progress_parameter_json": null,
+              "summary": "Collect 15,000 Honey-Soaked Battlefield",
+              "details": "I've heard some Epic Battles may be dropping these..."
+            },
+            "20941": {
+              "id": 20941,
+              "quest_id": 18039,
+              "sort_rank": 2,
+              "optional": true,
+              "initial_source": 0,
+              "progress_type": 15,
+              "progress_id": 155615,
+              "progress_goal": 1,
+              "progress_parameter_json": null,
+              "summary": "Open a Buzzing Box OR",
+              "details": "You will need to open a Buzzing Box to continue on with this legend."
+            },
+            "20942": {
+              "id": 20942,
+              "quest_id": 18039,
+              "sort_rank": 3,
+              "optional": true,
+              "initial_source": 0,
+              "progress_type": 15,
+              "progress_id": 155616,
+              "progress_goal": 1,
+              "progress_parameter_json": null,
+              "summary": "Open a Royal Buzzing Box",
+              "details": "You will need to open a Royal Buzzing Box to continue on with this legend."
+            }
+          }
+        },
+        "18040": {
+          "id": 18040,
+          "questline_id": 4421,
+          "category": 28,
+          "sort_rank": 8,
+          "asset_id": 13,
+          "duration": null,
+          "min_tasks_completed": 1,
+          "success_quest_id": 18041,
+          "start_costs": [],
+          "collect_costs": [],
+          "rewards": [
+            {
+              "id": 55521,
+              "quest_id": 18040,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48480,
+              "item_count": 2
+            },
+            {
+              "id": 55522,
+              "quest_id": 18040,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 12259,
+              "item_count": 100
+            },
+            {
+              "id": 55523,
+              "quest_id": 18040,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 51434,
+              "item_count": 100
+            },
+            {
+              "id": 55524,
+              "quest_id": 18040,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48520,
+              "item_count": 200
+            }
+          ],
+          "invisible_rewards": [],
+          "unrewards": [],
+          "summary": "Collect 12,500 Swarm of Arrows!",
+          "details": "The Sunswarm will attempt to simply fly over the city walls...we cannot let that be an option for them!",
+          "success_message": "Archers! Turn any Sunswarm you see into a bumblebee pincushion! We're the last line of defense.",
+          "failure_message": "There is more to do here. We must not give up yet...",
+          "auto_start": true,
+          "questlinks": [],
+          "tasks": {
+            "20943": {
+              "id": 20943,
+              "quest_id": 18040,
+              "sort_rank": 1,
+              "optional": false,
+              "initial_source": 155622,
+              "progress_type": 1,
+              "progress_id": 155622,
+              "progress_goal": 12500,
+              "progress_parameter_json": null,
+              "summary": "Collect 12,500 Swarm of Arrows!",
+              "details": "I've heard some Epic Battles may be dropping these..."
+            }
+          }
+        },
+        "18041": {
+          "id": 18041,
+          "questline_id": 4421,
+          "category": 28,
+          "sort_rank": 9,
+          "asset_id": 13,
+          "duration": null,
+          "min_tasks_completed": 2,
+          "success_quest_id": 18042,
+          "start_costs": [],
+          "collect_costs": [],
+          "rewards": [
+            {
+              "id": 55525,
+              "quest_id": 18041,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48480,
+              "item_count": 4
+            },
+            {
+              "id": 55526,
+              "quest_id": 18041,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 12259,
+              "item_count": 250
+            },
+            {
+              "id": 55527,
+              "quest_id": 18041,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 51434,
+              "item_count": 250
+            },
+            {
+              "id": 55528,
+              "quest_id": 18041,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48520,
+              "item_count": 250
+            },
+            {
+              "id": 55529,
+              "quest_id": 18041,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 35,
+              "item_count": 1
+            }
+          ],
+          "invisible_rewards": [],
+          "unrewards": [],
+          "summary": "Collect 27,500 Swarm of Arrows! AND have 50 allies OR complete 225 PvP actions",
+          "details": "Some have broken from Brannyn's battle and made their way over! Shoot them out of the sky!",
+          "success_message": "Not a single one made it past us! Hmm...what is the commander moving his forces for?",
+          "failure_message": "There is more to do here. We must not give up yet...",
+          "auto_start": true,
+          "questlinks": [],
+          "tasks": {
+            "20944": {
+              "id": 20944,
+              "quest_id": 18041,
+              "sort_rank": 1,
+              "optional": false,
+              "initial_source": 155622,
+              "progress_type": 1,
+              "progress_id": 155622,
+              "progress_goal": 27500,
+              "progress_parameter_json": null,
+              "summary": "Collect 27,500 Swarm of Arrows!",
+              "details": "I've heard some Epic Battles may be dropping these..."
+            },
+            "20945": {
+              "id": 20945,
+              "quest_id": 18041,
+              "sort_rank": 2,
+              "optional": true,
+              "initial_source": 0,
+              "progress_type": 56,
+              "progress_id": 0,
+              "progress_goal": 50,
+              "progress_parameter_json": null,
+              "summary": "Have 50 allies OR",
+              "details": "You need to currently own at least 50 allies."
+            },
+            "20946": {
+              "id": 20946,
+              "quest_id": 18041,
+              "sort_rank": 3,
+              "optional": true,
+              "initial_source": 0,
+              "progress_type": 70,
+              "progress_id": 0,
+              "progress_goal": 225,
+              "progress_parameter_json": null,
+              "summary": "Complete 225 PVP actions",
+              "details": "These actions must be successful."
+            }
+          }
+        },
+        "18042": {
+          "id": 18042,
+          "questline_id": 4421,
+          "category": 28,
+          "sort_rank": 10,
+          "asset_id": 13,
+          "duration": null,
+          "min_tasks_completed": 2,
+          "success_quest_id": 18033,
+          "start_costs": [],
+          "collect_costs": [],
+          "rewards": [
+            {
+              "id": 55530,
+              "quest_id": 18042,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48480,
+              "item_count": 6
+            },
+            {
+              "id": 55531,
+              "quest_id": 18042,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 12259,
+              "item_count": 350
+            },
+            {
+              "id": 55532,
+              "quest_id": 18042,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48520,
+              "item_count": 350
+            },
+            {
+              "id": 55533,
+              "quest_id": 18042,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 51434,
+              "item_count": 350
+            },
+            {
+              "id": 55534,
+              "quest_id": 18042,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 65819,
+              "item_count": 1
+            }
+          ],
+          "invisible_rewards": [],
+          "unrewards": [],
+          "summary": "Collect 40,000 Swarm of Arrows! AND open a box",
+          "details": "The commander has abandoned his defenses! We'll have to cover for him while he battles in the field!",
+          "success_message": "That's the last of the Sunswarm...and it looks like Commander Brannyn is returning with Holm's forces.",
+          "failure_message": "There is more to do here. We must not give up yet...",
+          "auto_start": true,
+          "questlinks": [],
+          "tasks": {
+            "20947": {
+              "id": 20947,
+              "quest_id": 18042,
+              "sort_rank": 1,
+              "optional": false,
+              "initial_source": 155622,
+              "progress_type": 1,
+              "progress_id": 155622,
+              "progress_goal": 40000,
+              "progress_parameter_json": null,
+              "summary": "Collect 40,000 Swarm of Arrows!",
+              "details": "I've heard some Epic Battles may be dropping these..."
+            },
+            "20948": {
+              "id": 20948,
+              "quest_id": 18042,
+              "sort_rank": 2,
+              "optional": true,
+              "initial_source": 0,
+              "progress_type": 15,
+              "progress_id": 155615,
+              "progress_goal": 1,
+              "progress_parameter_json": null,
+              "summary": "Open a Buzzing Box OR",
+              "details": "You will need to open a Buzzing Box to continue on with this legend."
+            },
+            "20949": {
+              "id": 20949,
+              "quest_id": 18042,
+              "sort_rank": 3,
+              "optional": true,
+              "initial_source": 0,
+              "progress_type": 15,
+              "progress_id": 155616,
+              "progress_goal": 1,
+              "progress_parameter_json": null,
+              "summary": "Open a Royal Buzzing Box",
+              "details": "You will need to open a Royal Buzzing Box to continue on with this legend."
+            }
+          }
+        }
+      }
+    },
+    "4422": {
+      "id": 4422,
+      "category": 138,
+      "sort_rank": 103,
+      "requirements_json": null,
+      "period_start_date": 1712775600,
+      "period_end_date": 1712862000,
+      "next_period_start_date": 1712862000,
+      "start_date": 1712170800,
+      "end_date": 1713380400,
+      "duration": 1440,
+      "interval": 1440,
+      "active": true,
+      "has_essential_questlinks": false,
+      "version": 83439944,
+      "quests": {
+        "18043": {
+          "id": 18043,
+          "questline_id": 4422,
+          "category": 138,
+          "sort_rank": 1,
+          "asset_id": 13,
+          "duration": null,
+          "min_tasks_completed": 1,
+          "success_quest_id": 18044,
+          "start_costs": [],
+          "collect_costs": [],
+          "rewards": [
+            {
+              "id": 55535,
+              "quest_id": 18043,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 5584,
+              "item_count": 10
+            }
+          ],
+          "invisible_rewards": [],
+          "unrewards": [],
+          "summary": "Do 15 actions in an Epic Battle",
+          "details": "The Sunswarm warrior bees have burrowed under the walls! Get some soldiers here immediately!",
+          "success_message": "They're pouring from the holes underneath the walls! We need to get close enough to seal the tunnels!",
+          "failure_message": "Maybe tomorrow?",
+          "auto_start": true,
+          "questlinks": [],
+          "tasks": {
+            "20950": {
+              "id": 20950,
+              "quest_id": 18043,
+              "sort_rank": 1,
+              "optional": false,
+              "initial_source": 0,
+              "progress_type": 48,
+              "progress_id": 0,
+              "progress_goal": 15,
+              "progress_parameter_json": null,
+              "summary": "Do 15 actions on any Epic Battle",
+              "details": "Join a clan to participate in Epic Battles!"
+            }
+          }
+        },
+        "18044": {
+          "id": 18044,
+          "questline_id": 4422,
+          "category": 138,
+          "sort_rank": 2,
+          "asset_id": 13,
+          "duration": null,
+          "min_tasks_completed": 1,
+          "success_quest_id": 18045,
+          "start_costs": [],
+          "collect_costs": [],
+          "rewards": [
+            {
+              "id": 55536,
+              "quest_id": 18044,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 5584,
+              "item_count": 25
+            },
+            {
+              "id": 55537,
+              "quest_id": 18044,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48520,
+              "item_count": 5
+            },
+            {
+              "id": 55538,
+              "quest_id": 18044,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 87164,
+              "item_count": 2
+            }
+          ],
+          "invisible_rewards": [],
+          "unrewards": [],
+          "summary": "Do 25 Attacks or Assassinates in an Epic Battle",
+          "details": "Keep fighting them back! We're slowly gaining ground with each moment!",
+          "success_message": "I can see the tunnel openings! Just push a little bit further!",
+          "failure_message": "Maybe tomorrow?",
+          "auto_start": true,
+          "questlinks": [],
+          "tasks": {
+            "20951": {
+              "id": 20951,
+              "quest_id": 18044,
+              "sort_rank": 1,
+              "optional": true,
+              "initial_source": 0,
+              "progress_type": 16,
+              "progress_id": 0,
+              "progress_goal": 25,
+              "progress_parameter_json": null,
+              "summary": "Perform 25 successful attacks in any Epic Battle OR",
+              "details": "These Attack actions must be successful."
+            },
+            "20952": {
+              "id": 20952,
+              "quest_id": 18044,
+              "sort_rank": 2,
+              "optional": true,
+              "initial_source": 0,
+              "progress_type": 18,
+              "progress_id": 0,
+              "progress_goal": 25,
+              "progress_parameter_json": null,
+              "summary": "Perform 25 successful assassinations in any Epic Battle",
+              "details": "These Assassinate actions must be successful."
+            }
+          }
+        },
+        "18045": {
+          "id": 18045,
+          "questline_id": 4422,
+          "category": 138,
+          "sort_rank": 3,
+          "asset_id": 13,
+          "duration": null,
+          "min_tasks_completed": 1,
+          "success_quest_id": null,
+          "start_costs": [],
+          "collect_costs": [],
+          "rewards": [
+            {
+              "id": 55539,
+              "quest_id": 18045,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 155615,
+              "item_count": 1
+            }
+          ],
+          "invisible_rewards": [],
+          "unrewards": [],
+          "summary": "Complete 1 Epic Battle",
+          "details": "NOW! Collapse the tunnels on top of them to deal a crushing blow!",
+          "success_message": "Now that's what I call a squashed bug! Still...their tenacity is formidable...we can't be sure they won't attempt this again.",
+          "failure_message": "Maybe tomorrow?",
+          "auto_start": true,
+          "questlinks": [],
+          "tasks": {
+            "20953": {
+              "id": 20953,
+              "quest_id": 18045,
+              "sort_rank": 1,
+              "optional": false,
+              "initial_source": 0,
+              "progress_type": 9,
+              "progress_id": 0,
+              "progress_goal": 1,
+              "progress_parameter_json": null,
+              "summary": "Complete 1 Epic Battle",
+              "details": "Complete any Epic Battle with your clan!"
+            }
+          }
+        }
+      },
+      "requirements_met": true
+    },
+    "4423": {
+      "id": 4423,
+      "category": 165,
+      "sort_rank": 104,
+      "requirements_json": null,
+      "period_start_date": 1712775600,
+      "period_end_date": 1712862000,
+      "next_period_start_date": 1712862000,
+      "start_date": 1712170800,
+      "end_date": 1713380400,
+      "duration": 1440,
+      "interval": 1440,
+      "active": true,
+      "has_essential_questlinks": false,
+      "version": 83439944,
+      "quests": {
+        "18046": {
+          "id": 18046,
+          "questline_id": 4423,
+          "category": 165,
+          "sort_rank": 1,
+          "asset_id": 34,
+          "duration": null,
+          "min_tasks_completed": 1,
+          "success_quest_id": 18047,
+          "start_costs": [],
+          "collect_costs": [],
+          "rewards": [
+            {
+              "id": 55540,
+              "quest_id": 18046,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 5584,
+              "item_count": 10
+            }
+          ],
+          "invisible_rewards": [],
+          "unrewards": [],
+          "summary": "Do 5 successful Battle actions",
+          "details": "I need to get these wounded soldiers patched up so that they may return to the battlefield...or at least survive!",
+          "success_message": "Looks like many of them were affected by poison stingers from warrior bees...",
+          "failure_message": "Maybe tomorrow?",
+          "auto_start": true,
+          "questlinks": [],
+          "tasks": {
+            "20954": {
+              "id": 20954,
+              "quest_id": 18046,
+              "sort_rank": 1,
+              "optional": false,
+              "initial_source": 0,
+              "progress_type": 70,
+              "progress_id": 0,
+              "progress_goal": 5,
+              "progress_parameter_json": null,
+              "summary": "Do 5 successful actions in Battle",
+              "details": "Sucessfully perform any action from Battle with another player"
+            }
+          }
+        },
+        "18047": {
+          "id": 18047,
+          "questline_id": 4423,
+          "category": 165,
+          "sort_rank": 2,
+          "asset_id": 34,
+          "duration": null,
+          "min_tasks_completed": 1,
+          "success_quest_id": 18048,
+          "start_costs": [],
+          "collect_costs": [],
+          "rewards": [
+            {
+              "id": 55541,
+              "quest_id": 18047,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 5584,
+              "item_count": 25
+            },
+            {
+              "id": 55542,
+              "quest_id": 18047,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 48520,
+              "item_count": 5
+            },
+            {
+              "id": 55543,
+              "quest_id": 18047,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 87164,
+              "item_count": 2
+            }
+          ],
+          "invisible_rewards": [],
+          "unrewards": [],
+          "summary": "Use 1 Health Crystal",
+          "details": "I can craft an antidote but it will take time...hold on, everyone.",
+          "success_message": "That should be enough antidote to keep them stable until the battle is over.",
+          "failure_message": "Maybe tomorrow?",
+          "auto_start": true,
+          "questlinks": [],
+          "tasks": {
+            "20955": {
+              "id": 20955,
+              "quest_id": 18047,
+              "sort_rank": 1,
+              "optional": false,
+              "initial_source": 0,
+              "progress_type": 47,
+              "progress_id": 0,
+              "progress_goal": 1,
+              "progress_parameter_json": null,
+              "summary": "Use 1 Health Crystal",
+              "details": "You must use Health Crystals and not regenerate with Nobility Points to complete this."
+            }
+          }
+        },
+        "18048": {
+          "id": 18048,
+          "questline_id": 4423,
+          "category": 165,
+          "sort_rank": 3,
+          "asset_id": 34,
+          "duration": null,
+          "min_tasks_completed": 1,
+          "success_quest_id": null,
+          "start_costs": [],
+          "collect_costs": [],
+          "rewards": [
+            {
+              "id": 55544,
+              "quest_id": 18048,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 155615,
+              "item_count": 1
+            }
+          ],
+          "invisible_rewards": [],
+          "unrewards": [],
+          "summary": "Do 10 successful Battle attacks OR assassinations",
+          "details": "Now to apply the antidote to those that need it. Sorry...this might sting...",
+          "success_message": "It was just enough! Some soldiers are even healthy enough to return to battle... Be more careful out there this time!",
+          "failure_message": "Maybe tomorrow?",
+          "auto_start": true,
+          "questlinks": [],
+          "tasks": {
+            "20956": {
+              "id": 20956,
+              "quest_id": 18048,
+              "sort_rank": 1,
+              "optional": true,
+              "initial_source": 0,
+              "progress_type": 39,
+              "progress_id": 0,
+              "progress_goal": 10,
+              "progress_parameter_json": null,
+              "summary": "Perform 10 successful attacks in Battle OR",
+              "details": "Successfully Attack players in Battle"
+            },
+            "20957": {
+              "id": 20957,
+              "quest_id": 18048,
+              "sort_rank": 2,
+              "optional": true,
+              "initial_source": 0,
+              "progress_type": 41,
+              "progress_id": 0,
+              "progress_goal": 10,
+              "progress_parameter_json": null,
+              "summary": "Perform 10 successful assassinations in Battle",
+              "details": "Successfully Assassinate players in Battle"
+            }
+          }
+        }
+      },
+      "requirements_met": true
+    },
+    "4424": {
+      "id": 4424,
+      "category": 72,
+      "sort_rank": 105,
+      "requirements_json": null,
+      "period_start_date": 1712170800,
+      "period_end_date": 1713380400,
+      "next_period_start_date": null,
+      "start_date": 1712170800,
+      "end_date": 1713380400,
+      "duration": null,
+      "interval": null,
+      "active": true,
+      "has_essential_questlinks": false,
+      "version": 83439944,
+      "quests": {
+        "18049": {
+          "id": 18049,
+          "questline_id": 4424,
+          "category": 72,
+          "sort_rank": 1,
+          "asset_id": 27,
+          "duration": null,
+          "min_tasks_completed": 1,
+          "success_quest_id": 18050,
+          "start_costs": [],
+          "collect_costs": [],
+          "rewards": [
+            {
+              "id": 55545,
+              "quest_id": 18049,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 35,
+              "item_count": 2
+            }
+          ],
+          "invisible_rewards": [],
+          "unrewards": [],
+          "summary": "Complete 20 Epic Battles",
+          "details": "Your Majesty, if we complete Epic Battles, we could help rid this land of evil.",
+          "success_message": "Excellent! We shall continue to protect our lands.",
+          "failure_message": "Augh...augh...the agony of defeat! Maybe next time...",
+          "auto_start": true,
+          "questlinks": [],
+          "tasks": {
+            "20958": {
+              "id": 20958,
+              "quest_id": 18049,
+              "sort_rank": 1,
+              "optional": false,
+              "initial_source": 0,
+              "progress_type": 9,
+              "progress_id": 0,
+              "progress_goal": 20,
+              "progress_parameter_json": null,
+              "summary": "Complete 20 Epic Battles",
+              "details": "You can complete any Epic Battle."
+            }
+          }
+        },
+        "18050": {
+          "id": 18050,
+          "questline_id": 4424,
+          "category": 72,
+          "sort_rank": 2,
+          "asset_id": 27,
+          "duration": null,
+          "min_tasks_completed": 1,
+          "success_quest_id": 18051,
+          "start_costs": [],
+          "collect_costs": [],
+          "rewards": [
+            {
+              "id": 55546,
+              "quest_id": 18050,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 5584,
+              "item_count": 500
+            }
+          ],
+          "invisible_rewards": [],
+          "unrewards": [],
+          "summary": "Upgrade equipment 10 times",
+          "details": "Your Majesty, prepare for battle by improving your weapons and armor.",
+          "success_message": "This new equipment will make you an even more fierce warrior.",
+          "failure_message": "Augh...augh...the agony of defeat! Maybe next time...",
+          "auto_start": true,
+          "questlinks": [],
+          "tasks": {
+            "20959": {
+              "id": 20959,
+              "quest_id": 18050,
+              "sort_rank": 2,
+              "optional": false,
+              "initial_source": 0,
+              "progress_type": 28,
+              "progress_id": 0,
+              "progress_goal": 10,
+              "progress_parameter_json": null,
+              "summary": "Upgrade equipment 10 times",
+              "details": "You must upgrade any equipment 10 times to complete this."
+            }
+          }
+        },
+        "18051": {
+          "id": 18051,
+          "questline_id": 4424,
+          "category": 72,
+          "sort_rank": 3,
+          "asset_id": 27,
+          "duration": null,
+          "min_tasks_completed": 1,
+          "success_quest_id": 18052,
+          "start_costs": [],
+          "collect_costs": [],
+          "rewards": [
+            {
+              "id": 55547,
+              "quest_id": 18051,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 41789,
+              "item_count": 1
+            }
+          ],
+          "invisible_rewards": [],
+          "unrewards": [],
+          "summary": "Use 5 Health Crystals",
+          "details": "Ensure you have all of your soldiers and spies to help you in battle.",
+          "success_message": "The villagers are most appreciative of our aid!",
+          "failure_message": "Augh...augh...the agony of defeat! Maybe next time...",
+          "auto_start": true,
+          "questlinks": [],
+          "tasks": {
+            "20960": {
+              "id": 20960,
+              "quest_id": 18051,
+              "sort_rank": 3,
+              "optional": false,
+              "initial_source": 0,
+              "progress_type": 47,
+              "progress_id": 0,
+              "progress_goal": 5,
+              "progress_parameter_json": null,
+              "summary": "Use 5 Health Crystals",
+              "details": "You must use Health Crystals and not regenerate with Nobility Points to complete this."
+            }
+          }
+        },
+        "18052": {
+          "id": 18052,
+          "questline_id": 4424,
+          "category": 72,
+          "sort_rank": 4,
+          "asset_id": 27,
+          "duration": null,
+          "min_tasks_completed": 1,
+          "success_quest_id": 18053,
+          "start_costs": [],
+          "collect_costs": [],
+          "rewards": [
+            {
+              "id": 55548,
+              "quest_id": 18052,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 49578,
+              "item_count": 1
+            }
+          ],
+          "invisible_rewards": [],
+          "unrewards": [],
+          "summary": "Attack 300 times AND Assassinate 300 times in any Epic Battle",
+          "details": "Another Epic Battle awaits. Let us go forth and show them our might!",
+          "success_message": "Another victory! You are truly a master on the field.",
+          "failure_message": "Augh...augh...the agony of defeat! Maybe next time...",
+          "auto_start": true,
+          "questlinks": [],
+          "tasks": {
+            "20961": {
+              "id": 20961,
+              "quest_id": 18052,
+              "sort_rank": 4,
+              "optional": false,
+              "initial_source": 0,
+              "progress_type": 16,
+              "progress_id": 0,
+              "progress_goal": 300,
+              "progress_parameter_json": null,
+              "summary": "Attack 300 times in any Epic Battle AND",
+              "details": "You can do this on any Epic Battle."
+            },
+            "20962": {
+              "id": 20962,
+              "quest_id": 18052,
+              "sort_rank": 5,
+              "optional": false,
+              "initial_source": 0,
+              "progress_type": 18,
+              "progress_id": 0,
+              "progress_goal": 300,
+              "progress_parameter_json": null,
+              "summary": "Assassinate 300 times in any Epic Battle",
+              "details": "You can do this on any Epic Battle."
+            }
+          }
+        },
+        "18053": {
+          "id": 18053,
+          "questline_id": 4424,
+          "category": 72,
+          "sort_rank": 5,
+          "asset_id": 27,
+          "duration": null,
+          "min_tasks_completed": 1,
+          "success_quest_id": null,
+          "start_costs": [],
+          "collect_costs": [],
+          "rewards": [
+            {
+              "id": 55549,
+              "quest_id": 18053,
+              "category": 1,
+              "item_type": 1,
+              "item_id": 49580,
+              "item_count": 1
+            }
+          ],
+          "invisible_rewards": [],
+          "unrewards": [],
+          "summary": "Make 200 PvP actions",
+          "details": "It is time. We must lead our army to victory. FOR THE CROWN!",
+          "success_message": "Well done, Your Majesty. You continue to be a most respected leader.",
+          "failure_message": "Augh...augh...the agony of defeat! Maybe next time...",
+          "auto_start": true,
+          "questlinks": [],
+          "tasks": {
+            "20963": {
+              "id": 20963,
+              "quest_id": 18053,
+              "sort_rank": 6,
+              "optional": false,
+              "initial_source": 0,
+              "progress_type": 70,
+              "progress_id": 0,
+              "progress_goal": 200,
+              "progress_parameter_json": null,
+              "summary": "Make 200 PvP actions",
+              "details": "You can either attack, scout, steal, or assassinate to complete these actions."
+            }
+          }
+        }
+      },
+      "requirements_met": true
+    }
+  },
+  "user_quests": {
+    "277089981": {
+      "id": 277089981,
+      "user_id": 1958538051,
+      "quest_id": 18023,
+      "questline_id": 4420,
+      "start_date": 1712548769,
+      "end_date": 1713380400,
+      "collect_by_date": 1713380400,
+      "collect_date": null,
+      "expire_date": 1713380400,
+      "task_end_date": 1713380700,
+      "completed": false,
+      "iteration": 0,
+      "selected_questlink_id": null,
+      "user_quest_tasks": {
+        "20919": {
+          "id": 69724535,
+          "user_quest_id": 277089981,
+          "task_id": 20919,
+          "progress_type": 1,
+          "progress_amount": 0,
+          "progress_id": 155619
+        }
+      }
+    }
+  },
+  "disable_pimd_dorm": false,
+  "quests_locked": false,
+  "show_new_event_button": true,
+  "disable_transmute": false,
+  "helpfish_polling_rate": -1,
+  "quest_task_state_ping_rate": 30,
+  "show_castle": true,
+  "group_announcement_enabled": true,
+  "showcase_filter": 0,
+  "showcase_sort": 0,
+  "showcase_sort_order_increasing": true,
+  "show_reward_inbox": true,
+  "show_chat_popup": true,
+  "group_avatar_enabled": false,
+  "show_review_prompt": true,
+  "chat_channels_enabled": false,
+  "chat_country_code": "CA",
+  "gdpr_last_message_id": 0,
+  "party_enabled": true,
+  "show_arrow_item_id": 28888,
+  "timer_item_max_slots": [],
+  "user_buy_item_counts": [],
+  "hide_pets": true,
+  "user_split_tests": {},
+  "item_images_testing_config": [],
+  "timer_item_points_conversion": {
+    "300": 0,
+    "900": 2,
+    "1800": 3,
+    "3600": 4,
+    "10800": 10,
+    "28800": 23,
+    "43200": 32,
+    "86400": 60,
+    "259200": 165,
+    "604800": 375,
+    "2592000": 1550,
+    "7776000": 4500,
+    "31536000": 17500,
+    "157680000": 85000
+  },
+  "websocket_domain": null,
+  "email_meta": {
+    "email": "yemelesbum___@verizonmail.ca",
+    "verified": false,
+    "consented": null
+  },
+  "competitions_ping_rate": 135,
+  "top_players_from_last_event": null,
+  "next_video_available_time": null,
+  "competition_state": {
+    "competition_instances": {
+      "846953445": {
+        "game_id": 1,
+        "instance_id": 846953445,
+        "competition_id": 1010086,
+        "active_start_date": 1712790000,
+        "active_end_date": 1712851200,
+        "visible_start_date": 1712790000,
+        "visible_end_date": 1712851200,
+        "progression_start_date": 1712793600,
+        "progression_end_date": 1712808000,
+        "reward_start_date": 1712808000,
+        "reward_end_date": 1712851200,
+        "cooldown_end_date": 1712822400,
+        "last_updated_date": 1712790000,
+        "schedule": {
+          "id": 1010086,
+          "game_id": 1,
+          "priority": 1,
+          "properties": {}
+        },
+        "schedule_instance_id": 528294,
+        "tag": 0,
+        "schedule_order": 4,
+        "randomized_property_id": null
+      }
+    },
+    "competition_progresses": {
+      "846953445": {
+        "game_id": 1,
+        "user_id": 1958538051,
+        "competition_instance_id": 846953445,
+        "participant_id": 1958538051,
+        "class_id": 0,
+        "division_id": 0,
+        "state": 0,
+        "locked_levels_available": null,
+        "levels_available": [],
+        "levels_excluded": [],
+        "levels_collected": [],
+        "last_collection_date": null,
+        "last_updated_date": 1712796448.349775,
+        "progress": {
+          "game_id": 1,
+          "competition_instance_id": 846953445,
+          "class_id": 0,
+          "division_id": 0,
+          "participant_id": 1958538051,
+          "score": 0,
+          "rank": null,
+          "last_updated_date": 1712796448.336007
+        },
+        "uncollected_levels": []
+      }
+    }
+  },
+  "competition_dialogues": [],
+  "show_gdpr_dialog": false,
+  "hide_competition_winners": false,
+  "show_app_tracking": true,
+  "competition_config_information": {
+    "competition_vote_token_id": null,
+    "competition_support_vote_token_id": null,
+    "competition_incrementer_hook": null
+  },
+  "offer_wall_promo": 0,
+  "competition_score_type_cap_enabled": true,
+  "targeted_offers": {
+    "targeted_offers": [],
+    "targeted_offers_iap": [],
+    "has_new_offers": false
+  },
+  "targeted_offer_popup": null,
+  "account_deletion_request": null,
+  "helpshift_context": {
+    "user_id": {
+      "value": "1958538051",
+      "type": "number"
+    },
+    "public_ip_address": {
+      "value": "138.199.48.155",
+      "type": "singleline"
+    },
+    "total_value": {
+      "value": "0.0",
+      "type": "number"
+    },
+    "account_creation_date": {
+      "value": 1601329344000,
+      "type": "date"
+    },
+    "client_version": {
+      "value": "323.0",
+      "type": "number"
+    },
+    "recent_spend": {
+      "value": "0.0",
+      "type": "number"
+    },
+    "days_since_user_creation": {
+      "value": "1290",
+      "type": "number"
+    }
+  },
+  "helpshift_config": {
+    "enableContactUs": "ALWAYS"
+  },
+  "rev_u_offer_wall_url": "https://publishers.revenueuniverse.com/wallresp/899/offers",
+  "video_ad_max_watch_counts": {
+    "reward_wheel": 25,
+    "regen": 3
+  },
+  "multi_dorm_rooms_enabled": null,
+  "cross_promo_campaign": null,
+  "refresh_token": "7VNLbGZ8JOTub84OzJrQXd4g9zfJjk/iTk8prVJ+QCVduTmB9LGosk3IlrShnooZpelfVgSn9ODAesYXwxTXmg==",
+  "mac_algorithm": "hmac-sha-256",
+  "expires_in": 86400,
+  "access_token": "COlL/GMS9Gj6GT0x4BGUcy1bfHY/yLrR22zQYp9b9pCQXue88lIWgfNq/Tye56y/Uac/SL+KVyG2eiYykDqxeA==",
+  "mac_key": "NECpOT433L/FpmXc/gISLY39NwG/baVMYPwulYu2cqvY1kb/Z6JDc1rtIQRGhmLaMiHMEaUX3XDXPqYVF9g6Zw==",
+  "helpshift_enabled": true
+}

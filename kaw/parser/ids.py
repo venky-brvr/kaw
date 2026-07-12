@@ -1,0 +1,19 @@
+"""Item IDs."""
+
+from enum import Enum
+
+
+class Items(Enum):
+    """Item IDs."""
+
+    OSMON_PLATE = 12258
+    DEEPMINE_PLATE = 12259
+    FATESANDS_PLATE = 51434
+    PALLUMEN_PLATE = 87163
+    TRADER_TOKENS = 48520
+    HEALTH_CRYSTAL = 35
+    INFERNO = 462
+    AQUA = 461
+    SILVER_BARS = 5584
+    GOLD_BARS = 48479
+    SEAL_OF_THE_DAMNED = 1662

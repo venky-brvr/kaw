@@ -1,0 +1,21 @@
+line-length = 88
+
+[lint]
+select = ["ALL"]
+ignore = ["ANN101", "ANN102", "ANN001", "ANN002", "ANN003", "RET504", "PLR0913", "D107", "SLF001", "FA100", "TRY003", "EM102", "D401", "D407", "D406", "S101", "TD002", "TD003", "FIX002", "D413", "EM101", "FA102"]
+
+[lint.per-file-ignores]
+"__init__.py" = [
+    "D104",  # Ignore missing docstrings in __init__ files.
+]
+"user.py" = [
+    "S105",  # don't search hardcoded passwords in tests
+    "ANN401",  # Disable the check for 'Any' return types, since the user methods rely on his
+               # to function with the @to_model and @many decorators.
+]
+"router.py" = [
+    "SIM108",
+]
+"pool.py" = [
+    "ANN401",
+]
