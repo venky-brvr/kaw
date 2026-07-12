@@ -11,6 +11,10 @@ that was in use from 2020 - 2025.
 The code is still functional, but some of the version parameters - game version, client version, etc. - need to be
 updated and maintained by anyone looking to use this client.
 
+## Related Projects
+
+1. [kaw-growth](https://github.com/breid48/kaw-growth) - A Kingdoms at War growth bot that completes epic battles, competitions, legends, collects and open boxes, and enchants and transmutes equipment.
+
 ## Documentation
 
 - [Quick Start](#quick-start)
