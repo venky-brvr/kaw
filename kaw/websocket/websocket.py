@@ -36,7 +36,7 @@ class WebsocketClient:
     def __init__(
         self,
         uri: str,
-        proxy: HttpProxy,
+        proxy: HttpProxy | None,
         access_token: str,
         consumer: WebsocketMessageConsumer | None = None,
     ) -> None:
@@ -60,6 +60,7 @@ class WebsocketClient:
 
     def _create_socks5_socket(self) -> socks.socksocket:
         """Create a SOCKS5 enabled socket."""
+        assert self.proxy is not None
         sock = socks.socksocket()
         sock.set_proxy(
             proxy_type=socks.SOCKS5,
@@ -80,6 +81,16 @@ class WebsocketClient:
         Args:
             additional_headers: Additional headers to use when opening the connection.
         """
+        if self.proxy is None:
+            # No proxy configured: let websockets open a direct connection.
+            return websockets.connect(
+                uri=self.uri,
+                ssl=ssl.create_default_context(),
+                user_agent_header=None,
+                compression=None,
+                additional_headers=additional_headers,
+            )
+
         socket = self.socket
 
         if not socket:

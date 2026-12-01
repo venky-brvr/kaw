@@ -1,5 +1,5 @@
 # ruff: noqa
-from typing import Dict, TypedDict
+from typing import Dict, NotRequired, Optional, TypedDict
 
 from pydantic import RootModel
 
@@ -39,7 +39,7 @@ class UserConfigModel(ImmutableBaseModel):
     password: str
     type: str
     device_id: str
-    proxy: str
+    proxy: Optional[str] = None  # Optional: omit or leave empty to connect directly.
     refresh_token: str
 
 
@@ -56,5 +56,5 @@ class UserConfig(TypedDict):
     password: str
     type: str
     device_id: str
-    proxy: str
+    proxy: NotRequired[Optional[str]]
     refresh_token: str

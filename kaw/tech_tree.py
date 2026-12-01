@@ -7,7 +7,7 @@ from contextlib import closing
 from pathlib import Path
 from typing import Annotated, Any, Dict, List, Optional, Set, Union
 
-from pydantic import BaseModel, BeforeValidator, Field
+from pydantic import BaseModel, BeforeValidator, ConfigDict, Field
 
 from kaw.structs import ItemType
 
@@ -127,10 +127,8 @@ class OptionalsJson(BaseModel):
     unlock_achievement_level: Optional[int] = None
     upgrade_map: Optional[Dict[str, ConversionLookup]] = None
 
-    class Config:
-        """Allow fields to also be populated by their alias."""
-
-        populate_by_name = True
+    # Allow fields to also be populated by their alias.
+    model_config = ConfigDict(populate_by_name=True)
 
     def total_stats(self) -> int:
         """Return the summed item stats of this item."""
@@ -172,7 +170,7 @@ def dict_factory(cursor, row) -> dict[str, Any]:
 class TechTree:
     """Simple operations on KaW's TechTree."""
 
-    def __init__(self, path: Union[str, os.PathLike[str]]) -> None:
+    def __init__(self, path: str | os.PathLike[str] | None) -> None:
         self.path = path
 
     def setup_connection(self, conn: sqlite3.Connection) -> sqlite3.Connection:
@@ -190,7 +188,12 @@ class TechTree:
             path: The path to the database.
         """
         if not path:
-            path = settings.config.config.tech_tree
+            path = self.path or settings.config.config.tech_tree
+        if not path:
+            raise ValueError(
+                "No TechTree database configured. Set 'tech_tree' in your settings "
+                "file to the path of TechTree.sqlite.",
+            )
         if isinstance(path, os.PathLike):
             path = os.fspath(path)
         filename = Path(path)

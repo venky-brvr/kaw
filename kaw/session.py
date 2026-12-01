@@ -27,8 +27,8 @@ class OAuthSession(ABC):
         """Get the password attached to this session."""
 
     @abstractmethod
-    def get_proxy(self) -> str:
-        """Get the HTTP proxy attached to this session."""
+    def get_proxy(self) -> str | None:
+        """Get the HTTP proxy for this session, or None for a direct connection."""
 
     @abstractmethod
     def get_refresh_token(self) -> Union[str, None]:

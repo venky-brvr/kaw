@@ -32,14 +32,16 @@ HeadersT = TypeVar("HeadersT", bound=HeadersModel)
 class BaseRequestModel(BaseModel, Generic[HeadersT]):
     """Base request model providing standard data validation."""
 
-    proxy: str
+    proxy: str | None = None
     url: str
     headers: HeadersT
 
     @field_validator("proxy")
     @classmethod
-    def valid_proxy(cls, v: str) -> str:
-        """Validate the proxy."""
+    def valid_proxy(cls, v: str | None) -> str | None:
+        """Validate the proxy. No proxy (None or empty) means a direct connection."""
+        if not v:
+            return None
         if not bool(re.match(VALID_PROXY_RE, v)):
             raise ValueError("invalid proxy format %s.", v)
         return v

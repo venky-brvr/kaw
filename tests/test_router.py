@@ -186,16 +186,18 @@ class TestRouter(unittest.TestCase):
             )
 
     @patch("kaw.request.Request.post")
-    def test_raises_on_missing_proxy(self, mock):
+    def test_missing_proxy_connects_directly(self, mock):
         router = Router(self.session)
         router.session.get_proxy = lambda: None
-        with self.assertRaises(ValidationError):
-            router.search_allies(
-                min_cost=5,
-                max_cost=10,
-                offset=20,
-                limit=20,
-            )
+        router.search_allies(
+            min_cost=5,
+            max_cost=10,
+            offset=20,
+            limit=20,
+        )
+        mock.assert_called_once()
+        model = mock.call_args.kwargs.get("model") or mock.call_args.args[0]
+        self.assertIsNone(model.proxy)
 
     @patch("kaw.request.Request.post")
     def test_wrong_type_optional_field(self, mock):

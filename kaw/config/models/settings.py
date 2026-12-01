@@ -1,4 +1,6 @@
 # ruff: noqa
+from typing import Optional
+
 from pydantic import BaseModel
 
 
@@ -10,13 +12,13 @@ class DataPushModel(BaseModel):
 
 
 class SettingsConfigModel(BaseModel):
-    require_proxy: bool
-    request_timeout: int
-    tech_tree: str
-    websocket_enable: bool
-    websocket_url: str
+    require_proxy: bool = False
+    request_timeout: int = 20
+    tech_tree: Optional[str] = None  # Path to TechTree.sqlite; needed by boxes/equipment.
+    websocket_enable: bool = False
+    websocket_url: str = "wss://api.kingdomsatwar.com/"
 
 
 class SettingsModel(BaseModel):
     config: SettingsConfigModel
-    data_push: DataPushModel
+    data_push: Optional[DataPushModel] = None

@@ -1,12 +1,13 @@
 config:
-  require_proxy: true
+  require_proxy: false  # true = refuse to send any request without a proxy
   request_timeout: 20
   tech_tree: /path/to/TechTree.sqlite
   websocket_enable: true
   websocket_url: wss://api.kingdomsatwar.com/
 
+# Optional section; remove it or set enabled: false if unused.
 data_push:
-  enabled: True
+  enabled: false
   base_url: http://base_url_here
   username: your_api_username
   password: your_api_password

@@ -16,6 +16,9 @@ logger = structlog.get_logger()
 
 def _get_access_token(base_url: str) -> str | None:
     """Retrieve an access token from the remote service."""
+    data_push = settings.config.data_push
+    if data_push is None:
+        return None
     with contextlib.suppress(
         requests.exceptions.Timeout,
         requests.exceptions.ConnectionError,
@@ -23,8 +26,8 @@ def _get_access_token(base_url: str) -> str | None:
         response = requests.post(
             f"{base_url}/api/auth/login",  # TODO: Configure entire path in settings.
             json={
-                "username": settings.config.data_push.username,
-                "password": settings.config.data_push.password,
+                "username": data_push.username,
+                "password": data_push.password,
             },
             timeout=15,
         )
@@ -106,6 +109,8 @@ def push_data(data: JSONType) -> None:
         email=data["email_meta"]["email"],
     )
 
+    if settings.config.data_push is None:
+        return
     base_url = settings.config.data_push.base_url
     access_token = _get_access_token(base_url)
     if not access_token:

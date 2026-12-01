@@ -175,7 +175,7 @@ class User(OAuthSession):
         router (Router): Object routing requests.
         email (str): The accounts email.
         password (str): The accounts password.
-        proxy (str): The accounts proxy, given in x format.
+        proxy (str | None): The accounts proxy, or None to connect directly.
         device_id (str): The accounts device id.
         client_information (dict): The accounts client information.
         context (AuthContext): The configuration object.
@@ -187,7 +187,7 @@ class User(OAuthSession):
         self,
         email: str,
         password: str,
-        proxy: str,
+        proxy: str | None,
         device_id: str,
         client_information: dict[str, Any],  # TypedDict?
         refresh_token: str,
@@ -268,7 +268,7 @@ class User(OAuthSession):
         """Initiate websocket subscriptions and listen for messages."""
         access_token = self.get_access_token()
         assert access_token
-        proxy_obj = AuthenticatedHttpProxy(self.proxy)
+        proxy_obj = AuthenticatedHttpProxy(self.proxy) if self.proxy else None
         client = WebsocketClient(
             uri=settings.config.config.websocket_url,
             proxy=proxy_obj,
@@ -290,7 +290,7 @@ class User(OAuthSession):
         self.update(response_json)
         for event in self.events:
             event(response_json)
-        if settings.config.data_push.enabled:
+        if settings.config.data_push and settings.config.data_push.enabled:
             # TODO: Add `last_push` time and `push_interval` to settings.
             # Only push every `push_interval` amount of time.
             push_data(response_json)
@@ -1346,8 +1346,8 @@ class User(OAuthSession):
         """Get the password attached to this user."""
         return self.password
 
-    def get_proxy(self) -> str:
-        """Get the proxy attached to this user."""
+    def get_proxy(self) -> str | None:
+        """Get the proxy attached to this user, or None for a direct connection."""
         return self.proxy
 
     def __str__(self) -> str:
