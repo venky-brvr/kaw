@@ -256,6 +256,9 @@ class NewItemManager:
             return
         if not response_json["new_items"]:
             return
+        if not tech_tree_path:
+            # No local TechTree configured, so there is nowhere to store new items.
+            return
 
         new_items = [NewItem.model_validate(x) for x in response_json["new_items"]]
 

@@ -181,6 +181,9 @@ def get_equipment_with_stats(raw: JSONType) -> list[EquipmentWithStats]:
     """Fetch a list of all equipment owned by the user including its stats."""
     if "13" not in raw["user_items"]:
         return []
+    if not tech_tree_path:
+        # Equipment stats come from the local TechTree; without it, skip them.
+        return []
     equipment_ids = [item["id"] for item in raw["user_items"]["13"]]
     locations = {int(item["id"]): item["location"] for item in raw["user_items"]["13"]}
 
