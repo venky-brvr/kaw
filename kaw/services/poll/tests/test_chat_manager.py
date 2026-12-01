@@ -1,6 +1,6 @@
 import unittest
 
-from services.poll.managers.world_chat import WorldChatManager
+from kaw.services.poll.managers.world_chat import WorldChatManager
 
 
 class TestChatManager(unittest.TestCase):

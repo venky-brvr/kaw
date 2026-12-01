@@ -7,6 +7,15 @@ import uuid
 from unittest.mock import Mock
 
 from kaw.parser import parser
+from kaw.tech_tree import tech_tree_path
+
+import os
+
+# These tests parse full account responses, which needs the game's TechTree.sqlite.
+requires_tech_tree = unittest.skipUnless(
+    tech_tree_path and os.path.exists(tech_tree_path),
+    "set 'tech_tree' in the settings file to TechTree.sqlite to run this test",
+)
 
 
 def load_json_file(path: str):
@@ -194,6 +203,7 @@ class TestParser(unittest.TestCase):
         )
         self.assertEqual(res["epic_battle_instance_id"], id_)
 
+    @requires_tech_tree
     def test_parse_event_items(self):
         res = parser.parse(self.sample_response)
         self.assertEqual(res["event_items"], 0)
@@ -201,11 +211,13 @@ class TestParser(unittest.TestCase):
         res = parser.parse(self.sample_response)
         self.assertEqual(res["event_items"], 1738)
 
+    @requires_tech_tree
     def test_parse_questline_ids(self):
         # TODO: Validate off of a live example.
         res = parser.parse(self.sample_response)
         self.assertIn("questline_ids", res)
 
+    @requires_tech_tree
     def test_parse_collectable_competition_ids(self):
         import copy
 
@@ -227,6 +239,7 @@ class TestParser(unittest.TestCase):
         res = parser.parse({"user_land": {"land_masks": m}})
         self.assertEqual(res["land_masks"], {1: 6, 2: 12, 3: 18, 4: 24, 5: 30})
 
+    @requires_tech_tree
     def test_parse_land_masks_full(self):
         m = {
             "1": 33554431,
@@ -356,6 +369,7 @@ class TestParser(unittest.TestCase):
     def test_parse_banner(self):
         pass
 
+    @requires_tech_tree
     def test_parse_equipment(self):
         # TODO: Important
         r = {

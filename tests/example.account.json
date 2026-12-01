@@ -28,6 +28,8 @@
       "Knights in Pyjamas": 75679195.01179348
     },  
     "newsfeed_last_viewed": 1692546393,
+    "sleep_time_start": 20,
+    "sleep_time_end": 5,
     "password": "R*8J%?0np40)",
     "type": "user",
     "device_id": "e5055486-b841-4069-b897-b7207e472616",
@@ -63,6 +65,8 @@
       "Warriors of Light": 85679195.01179348
     },
     "newsfeed_last_viewed": 1693556393,
+    "sleep_time_start": 20,
+    "sleep_time_end": 5,
     "password": "S*7K%?1mr51)",
     "type": "user",
     "device_id": "f6165597-c952-5170-c998-c8308f573727",
@@ -98,6 +102,8 @@
       "Guardians of the Realm": 95679195.01179348
     },
     "newsfeed_last_viewed": 1694566393,
+    "sleep_time_start": 20,
+    "sleep_time_end": 5,
     "password": "T*9L%?2nr62)",
     "type": "user",
     "device_id": "g7276608-d063-6281-d109-d9419g684838",

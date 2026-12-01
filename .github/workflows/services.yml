@@ -13,7 +13,7 @@ jobs:
     uses: ./.github/workflows/setup.yml
     with:
       DIRECTORY: ${{ matrix.target }}
-      PYTHON_VERSIONS: '["3.11", "3.12"]'
+      PYTHON_VERSIONS: '["3.12", "3.13"]'
   
   run-service-code-quality:
     strategy:
@@ -22,7 +22,7 @@ jobs:
     uses: ./.github/workflows/code_quality.yml
     with:
       DIRECTORY: ${{ matrix.target }}
-      PYTHON_VERSIONS: '["3.11", "3.12"]'
+      PYTHON_VERSIONS: '["3.12", "3.13"]'
   
   run-service-test:
     strategy:
@@ -31,4 +31,4 @@ jobs:
     uses: ./.github/workflows/test.yml
     with:
       DIRECTORY: ${{ matrix.target }}
-      PYTHON_VERSIONS: '["3.11", "3.12"]'
+      PYTHON_VERSIONS: '["3.12", "3.13"]'

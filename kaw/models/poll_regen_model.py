@@ -2,7 +2,7 @@
 from datetime import datetime
 from typing import Any, Dict, Optional, List
 
-from pydantic import BaseModel
+from pydantic import BaseModel, ConfigDict
 
 
 class UserBuildings(BaseModel):
@@ -14,8 +14,7 @@ class UserBuildings(BaseModel):
 
 
 class PollRegenModel(BaseModel):
-    class Config:
-        arbitrary_types_allowed = True
+    model_config = ConfigDict(arbitrary_types_allowed=True)
 
     offers_info: Optional[Dict[str, Any]] = None
     game_user: Optional[Dict[str, Any]] = None

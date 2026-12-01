@@ -1,8 +1,7 @@
-from pydantic import BaseModel
+from pydantic import BaseModel, ConfigDict
 
 
 class ImmutableBaseModel(BaseModel):
-    class Config:
-        """Disallow additional arguments."""
+    """Base model that disallows additional arguments."""
 
-        extra = "forbid"
+    model_config = ConfigDict(extra="forbid")

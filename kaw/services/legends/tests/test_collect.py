@@ -1,4 +1,4 @@
-# python3 -m unittest services.legends.tests.test_collect.TestCollect
+# python3 -m unittest kaw.services.legends.tests.test_collect.TestCollect
 
 import unittest
 from unittest.mock import MagicMock, patch
@@ -37,7 +37,7 @@ class TestCollect(unittest.TestCase):
         self.user.username = "MockUser"
         self.service = LegendService()
 
-    @patch("services.legends.managers.Manager.collect_quest")
+    @patch("kaw.services.legends.managers.Manager.collect_quest")
     def test_collect_doesnt_collect_quest_with_one_out_of_two_tasks_completed(
         self,
         mock_collect: MagicMock,
@@ -226,7 +226,7 @@ class TestCollect(unittest.TestCase):
             },
         )
         now = 1731092420
-        with patch("services.legends.models.questline.time") as mock_time:
+        with patch("kaw.services.legends.models.questline.time") as mock_time:
             manager = self.service.initialize_manager(
                 task=LegendTasks.COLLECT,
                 user=self.user,
@@ -242,7 +242,7 @@ class TestCollect(unittest.TestCase):
             # but we only completed 1 of them.
             mock_collect.assert_not_called()
 
-    @patch("services.legends.managers.Manager.collect_quest")
+    @patch("kaw.services.legends.managers.Manager.collect_quest")
     def test_collect_once_all_required_minimum_tasks_are_met(
         self,
         mock_collect: MagicMock,
@@ -432,7 +432,7 @@ class TestCollect(unittest.TestCase):
             },
         )
         now = 1731092420
-        with patch("services.legends.models.questline.time") as mock_time:
+        with patch("kaw.services.legends.models.questline.time") as mock_time:
             mock_time.time.return_value = now
             manager = self.service.initialize_manager(
                 task=LegendTasks.COLLECT,
@@ -444,11 +444,11 @@ class TestCollect(unittest.TestCase):
             manager.go()
             from unittest.mock import call
 
-            expected = [call(4575, 18799)]
+            expected = [call(quest_id=18799, user_quest_id=123)]
             # We don't make any ordering guarantees.
             mock_collect.assert_has_calls(expected, any_order=True)
 
-    @patch("services.legends.managers.Manager.collect_quest")
+    @patch("kaw.services.legends.managers.Manager.collect_quest")
     def test_collect_minimum_tasks_with_optional_task(self, mock_collect: MagicMock):
         # Same test as above, but with one required task and one optional.
         active_quests = GetActiveUserQuestsModel(
@@ -635,7 +635,7 @@ class TestCollect(unittest.TestCase):
             },
         )
         now = 1731092420
-        with patch("services.legends.models.questline.time") as mock_time:
+        with patch("kaw.services.legends.models.questline.time") as mock_time:
             mock_time.time.return_value = now
             manager = self.service.initialize_manager(
                 task=LegendTasks.COLLECT,
@@ -647,6 +647,6 @@ class TestCollect(unittest.TestCase):
             manager.go()
             from unittest.mock import call
 
-            expected = [call(4575, 18799)]
+            expected = [call(quest_id=18799, user_quest_id=123)]
             # We don't make any ordering guarantees.
             mock_collect.assert_has_calls(expected, any_order=True)

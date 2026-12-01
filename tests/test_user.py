@@ -53,6 +53,8 @@ class TestUser(unittest.TestCase):
             "clan_name": "test_clan_name",
             "last_applied": 100010001,  # TODO: this is actually a dictionary. this shouldnt of worked before - failed pydantic model?
             "newsfeed_last_viewed": 11111111,
+            "sleep_time_start": 20,
+            "sleep_time_end": 5,
             "context": AuthContextYAML(context_file),
         }
         data = {
@@ -93,6 +95,8 @@ class TestUser(unittest.TestCase):
         cls.user_mock = mock
         cls.user = User(**cls.user_attributes)
         cls.user.data.__dict__.update(data)
+        # Game actions now require a logged-in account (see kaw.guards).
+        cls.user.logged_in = True
         cls.user_mock.return_value = mock_response
         cls.user.router.request.session.send = mock
 
@@ -241,6 +245,7 @@ class TestUser(unittest.TestCase):
             "version": 186915,
             "client_secret": "n0ts0s3cr3t",
             "grant_type": "refresh_token",
+            "last_asset_invalidation_id_received": "-1",
             "client_information": json.dumps(
                 {
                     "android_advertising": "a8a30292-6c87-4011-a7e0-a7df88871402",

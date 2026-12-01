@@ -1,9 +1,7 @@
-# python3 -m unittest services.legends.tests.test_start_questlink.TestStartQuestlink
+# python3 -m unittest kaw.services.legends.tests.test_start_questlink.TestStartQuestlink
 
 import unittest
 from unittest.mock import MagicMock, patch
-
-from service import LegendService
 
 from kaw.models.collect_user_quest_model import UserQuest
 from kaw.models.get_active_user_quests import (
@@ -12,6 +10,7 @@ from kaw.models.get_active_user_quests import (
 from kaw.services.base import Service
 from kaw.services.legends.factory import LegendTasks
 from kaw.services.legends.models import Questlines
+from kaw.services.legends.service import LegendService
 from kaw.services.legends.tests.datas import MOCK_USER_DATA
 from kaw.user import User
 
@@ -38,7 +37,7 @@ class TestStartQuestlink(unittest.TestCase):
         self.user.username = "MockUser"
         self.service = LegendService()
 
-    @patch("services.legends.managers.Manager.start_questline")
+    @patch("kaw.services.legends.managers.Manager.start_questline")
     def test_requirements_not_met(self, mock: MagicMock):
         # Test that the questlink questline gets initiated once its requirements are met.
         active_quests = GetActiveUserQuestsModel(root={}).root
@@ -58,7 +57,7 @@ class TestStartQuestlink(unittest.TestCase):
         res = questline.is_requirements_met(self.user.data)
         self.assertEqual(True, res)
 
-    @patch("services.legends.managers.Manager.start_questline")
+    @patch("kaw.services.legends.managers.Manager.start_questline")
     def test_start_unitiated_questlink_questline(self, mock: MagicMock):
         # Test that the questlink questline gets initiated once its requirements are met.
         active_quests = GetActiveUserQuestsModel(root={}).root
@@ -74,8 +73,8 @@ class TestStartQuestlink(unittest.TestCase):
         mock.assert_called()
         mock.assert_called_once_with(4575)
 
-    @patch("services.legends.managers.Manager.select_questlink")
-    @patch("services.legends.managers.Manager.start_questline")
+    @patch("kaw.services.legends.managers.Manager.select_questlink")
+    @patch("kaw.services.legends.managers.Manager.start_questline")
     def test_make_first_questlink_selection(
         self,
         mock_questline: MagicMock,
@@ -113,10 +112,10 @@ class TestStartQuestlink(unittest.TestCase):
         self.user.data.event_items = 2000
         manager.go()
         mock_questlink.assert_called()
-        mock_questlink.assert_called_once_with(1812, 18799)
+        mock_questlink.assert_called_once_with(1812, 123)
 
-    @patch("services.legends.managers.Manager.select_questlink")
-    @patch("services.legends.managers.Manager.start_questline")
+    @patch("kaw.services.legends.managers.Manager.select_questlink")
+    @patch("kaw.services.legends.managers.Manager.start_questline")
     def test_make_first_questlink_selection_different_difficulty(
         self,
         mock_questline: MagicMock,
@@ -155,10 +154,10 @@ class TestStartQuestlink(unittest.TestCase):
         self.user.data.event_items = 2000
         manager.go()
         mock_questlink.assert_called()
-        mock_questlink.assert_called_once_with(1812, 18799)
+        mock_questlink.assert_called_once_with(1812, 123)
 
-    @patch("services.legends.managers.Manager.select_questlink")
-    @patch("services.legends.managers.Manager.start_questline")
+    @patch("kaw.services.legends.managers.Manager.select_questlink")
+    @patch("kaw.services.legends.managers.Manager.start_questline")
     def test_make_next_questlink_selection(
         self,
         mock_questline: MagicMock,
@@ -229,7 +228,7 @@ class TestStartQuestlink(unittest.TestCase):
         self.user.data.event_items = 2000
         manager.go()
         mock_questlink.assert_called()
-        mock_questlink.assert_called_once_with(1811, 18799)
+        mock_questlink.assert_called_once_with(1811, 125)
 
     def test_make_final_questlink_selection(self):
         # After the penultimate questlink is collected, test that the

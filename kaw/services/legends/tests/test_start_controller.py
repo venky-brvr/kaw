@@ -1,9 +1,8 @@
-# python3 -m unittest services.legends.tests.test_start_controller.TestStartLegendController
+# python3 -m unittest kaw.services.legends.tests.test_start_controller
 
 import unittest
 
-from service import LegendService
-
+from kaw.services.legends.service import LegendService
 from kaw.services.legends.tests.datas import MOCK_USER_DATA
 
 

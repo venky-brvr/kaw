@@ -126,7 +126,7 @@ Example:
 | newsfeed_last_viewed | integer   | A UNIX timestamp representing the last time the account viewed its newsfeed.
 | type                 | string    | The type of account. See: `structs.AccountType`
 | device_id            | string    | A UUID4 used for identifying this device. This value should be the same as the `app_set_id` in client_information.
-| proxy                | string    | The HTTP proxy used by this account. Required if `require_proxy` is true in the `settings.yaml` file.
+| proxy                | string    | Optional. The HTTP proxy used by this account. Leave it out (or empty) to connect directly. Required if `require_proxy` is true in the `settings.yaml` file.
 | refresh_token        | string    | The active refresh_token for this account.
 
 ## Context File
@@ -195,3 +195,30 @@ data_push:
   username: your_api_username
   password: your_api_password
 ```
+
+Every field has a default, so a minimal `settings.yaml` can be just `config: {}`.
+Defaults: `require_proxy: false`, `request_timeout: 20`, `tech_tree:` unset (only the
+boxes/equipment services and full-response parsing need it), `websocket_enable: false`,
+`websocket_url: wss://api.kingdomsatwar.com/`, and no `data_push` section.
+
+## Running the tests
+
+Requires Python 3.12 or newer.
+
+```bash
+pip install -e . -r requirements-dev.txt
+python tests/run.py                       # core tests
+AUTH_CONTEXT=./tests/example.auth.context.yaml \
+SETTINGS_CONFIG=./tests/example.settings.yaml \
+python -m pytest tests kaw/services       # everything, including service tests
+```
+
+Tests that parse full account responses are skipped unless `tech_tree` points to a
+local `TechTree.sqlite`.
+
+## Keeping up with game updates
+
+When the Android app updates, copy the new values from the `/game/login/oauth/`
+request (for example with HTTP Toolkit) into your auth context file:
+`version`, `client_version` (the app sends `user-agent: kawdroid/<client_version>`),
+and `client_information.version_name`.

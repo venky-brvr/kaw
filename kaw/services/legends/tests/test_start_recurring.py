@@ -1,9 +1,7 @@
-# python3 -m unittest services.legends.tests.test_start_recurring.TestStartRecurring
+# python3 -m unittest kaw.services.legends.tests.test_start_recurring.TestStartRecurring
 
 import unittest
 from unittest.mock import MagicMock, patch
-
-from service import LegendService
 
 from kaw.models.collect_user_quest_model import UserQuest
 from kaw.models.get_active_user_quests import (
@@ -12,6 +10,7 @@ from kaw.models.get_active_user_quests import (
 from kaw.services.base import Service
 from kaw.services.legends.factory import LegendTasks
 from kaw.services.legends.models import Questline, Questlines
+from kaw.services.legends.service import LegendService
 from kaw.services.legends.tests.datas import MOCK_USER_DATA
 from kaw.user import User
 
@@ -38,7 +37,7 @@ class TestStartRecurring(unittest.TestCase):
         self.user.username = "MockUser"
         self.service = LegendService()
 
-    @patch("services.legends.managers.Manager.start_questline")
+    @patch("kaw.services.legends.managers.Manager.start_questline")
     def test_start_recurring_start_of_event(self, mock: MagicMock):
         # Test that recurring questlines are started at the start of event.
         active_quests = GetActiveUserQuestsModel(root={}).root
@@ -57,7 +56,7 @@ class TestStartRecurring(unittest.TestCase):
         # We don't make any ordering guarantees.
         mock.assert_has_calls(expected, any_order=True)
 
-    @patch("services.legends.managers.Manager.start_questline")
+    @patch("kaw.services.legends.managers.Manager.start_questline")
     def test_start_recurring_period_two(self, mock: MagicMock):
         # Test that recurring questlines are reinitiated.
         active_quests = GetActiveUserQuestsModel(
@@ -236,7 +235,7 @@ class TestStartRecurring(unittest.TestCase):
             questlines=questlines.root,
             active_quests=active_quests,
         )
-        with patch("services.legends.models.questline.time") as mock_time:
+        with patch("kaw.services.legends.models.questline.time") as mock_time:
             mock_time.time.return_value = now
             self.user.data.event_items = 0
             manager.go()

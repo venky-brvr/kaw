@@ -10,14 +10,14 @@ on:
       PYTHON_VERSIONS:
         required: true
         type: string
-        description: A JSON string of a list of Python versions. Example - "['3.11', '3.12']"
+        description: A JSON string of a list of Python versions. Example - "['3.12', '3.13']"
 
 
 jobs:
   code-quality:
     strategy:
       matrix:
-        version: ['3.11', '3.12']
+        version: ['3.12', '3.13']
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v3
