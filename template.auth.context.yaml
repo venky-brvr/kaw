@@ -2,7 +2,7 @@ kaw:
   android:
     # Copy 'version' and 'client_version' from the /game/login/oauth/ request body
     # (HTTP Toolkit) whenever the game app updates. user-agent is kawdroid/<client_version>.
-    version: 187266
+    version: 187523
     client_version: 363
     channel_id: 16
     client_id: ata.squid.kaw
